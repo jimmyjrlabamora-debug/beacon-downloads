@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:04:41Z",
+ "updated": "2026-12-02T16:11:50Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.63",
-   "program_version": "4.45.7",
-   "tag": "secretary-v1.28.63",
-   "file": "Beacon_Secretary_Setup_1.28.63.zip",
-   "size": 46532035,
+   "version": "1.28.64",
+   "program_version": "4.45.8",
+   "tag": "secretary-v1.28.64",
+   "file": "Beacon_Secretary_Setup_1.28.64.zip",
+   "size": 46529859,
    "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.63/Beacon_Secretary_Setup_1.28.63.zip",
-   "whats_new": "v4.45.7 - THE WEBSITE'S COPY IS WEBSITE UPDATE 115 (setup 1.28.63)\n  - Its copy of the website is Website Update 115 (portal 115, rules 61): the licences of Beacon Presenter's public edition (a 7-day trial on each computer, then a code; one code = one computer, can be moved): the Cloud Function presenterLicence and two closed collections, presenter_codes and presenter_trials (only the lead pastor may read them; only the Cloud Function writes the trials). No change to the member portal itself.\n    Nothing else changed in Beacon Secretary or Beacon Attendance."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.64/Beacon_Secretary_Setup_1.28.64.zip",
+   "whats_new": "v4.45.8 - SIX WITNESSES ON THE DEDICATION CERTIFICATE, EACH SIGNS OVER THE PRINTED NAME (setup 1.28.64)\n  - The Certificate of Dedication shows up to 6 witnesses (was 5). Each name is printed under a line for the signature, and\n    the names are spread evenly: 1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3. Fewer witnesses move to fill the\n    space. The parents moved up a little to make room. The PDF and the Word file both. The record still keeps every witness."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.63",
-   "program_version": "4.45.7",
-   "tag": "attendance-v1.28.63",
-   "file": "Beacon_Attendance_Setup_1.28.63.zip",
-   "size": 46533948,
+   "version": "1.28.64",
+   "program_version": "4.45.8",
+   "tag": "attendance-v1.28.64",
+   "file": "Beacon_Attendance_Setup_1.28.64.zip",
+   "size": 46529865,
    "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.63/Beacon_Attendance_Setup_1.28.63.zip",
-   "whats_new": "v4.45.7 - THE WEBSITE'S COPY IS WEBSITE UPDATE 115 (setup 1.28.63)\n  - Its copy of the website is Website Update 115 (portal 115, rules 61): the licences of Beacon Presenter's public edition (a 7-day trial on each computer, then a code; one code = one computer, can be moved): the Cloud Function presenterLicence and two closed collections, presenter_codes and presenter_trials (only the lead pastor may read them; only the Cloud Function writes the trials). No change to the member portal itself.\n    Nothing else changed in Beacon Secretary or Beacon Attendance."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.64/Beacon_Attendance_Setup_1.28.64.zip",
+   "whats_new": "v4.45.8 - SIX WITNESSES ON THE DEDICATION CERTIFICATE, EACH SIGNS OVER THE PRINTED NAME (setup 1.28.64)\n  - The Certificate of Dedication shows up to 6 witnesses (was 5). Each name is printed under a line for the signature, and\n    the names are spread evenly: 1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3. Fewer witnesses move to fill the\n    space. The parents moved up a little to make room. The PDF and the Word file both. The record still keeps every witness."
   },
   {
    "key": "admin",
