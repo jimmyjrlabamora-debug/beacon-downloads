@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:45:29Z",
+ "updated": "2026-12-02T15:40:08Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.61",
-   "program_version": "4.45.5",
-   "tag": "secretary-v1.28.61",
-   "file": "Beacon_Secretary_Setup_1.28.61.zip",
-   "size": 46530706,
-   "date": "2026-11-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.61/Beacon_Secretary_Setup_1.28.61.zip",
-   "whats_new": "v4.45.5 - UPDATE NOW INSTALLS AGAIN (setup 1.28.61)\n  - Help → Update now did not install on some computers: the program closed and nothing happened (an antivirus program stopped the hidden PowerShell that does the update). It is now a plain batch file (update.cmd), and the program first checks that it started; if it did not, it offers to open the setup itself (Yes, Next, Install; Finish opens the program again). The log is in %TEMP%\\BeaconUpdate\\update.log.\n  - Install this version by hand once (from the download page)."
+   "version": "1.28.62",
+   "program_version": "4.45.6",
+   "tag": "secretary-v1.28.62",
+   "file": "Beacon_Secretary_Setup_1.28.62.zip",
+   "size": 46530874,
+   "date": "2026-12-02",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.62/Beacon_Secretary_Setup_1.28.62.zip",
+   "whats_new": "v4.45.6 - THE WEBSITE'S COPY IS WEBSITE UPDATE 114 (setup 1.28.62)\n  - Its copy of the member portal is Website Update 114 (portal 114): memory verses: a new verse every two weeks (the same three at two prayer meetings, each shown as week 1 to 6); Share as text / Share as picture (oldest first) for Messenger. The Disbursing Officer's Release now: grouped by the person who receives the money, with a subtotal each; no breakdown by fund; Due later this period behind a button.\n    Nothing else changed in Beacon Secretary or Beacon Attendance."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.61",
-   "program_version": "4.45.5",
-   "tag": "attendance-v1.28.61",
-   "file": "Beacon_Attendance_Setup_1.28.61.zip",
-   "size": 46528192,
-   "date": "2026-11-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.61/Beacon_Attendance_Setup_1.28.61.zip",
-   "whats_new": "v4.45.5 - UPDATE NOW INSTALLS AGAIN (setup 1.28.61)\n  - Help → Update now did not install on some computers: the program closed and nothing happened (an antivirus program stopped the hidden PowerShell that does the update). It is now a plain batch file (update.cmd), and the program first checks that it started; if it did not, it offers to open the setup itself (Yes, Next, Install; Finish opens the program again). The log is in %TEMP%\\BeaconUpdate\\update.log.\n  - Install this version by hand once (from the download page)."
+   "version": "1.28.62",
+   "program_version": "4.45.6",
+   "tag": "attendance-v1.28.62",
+   "file": "Beacon_Attendance_Setup_1.28.62.zip",
+   "size": 46531137,
+   "date": "2026-12-02",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.62/Beacon_Attendance_Setup_1.28.62.zip",
+   "whats_new": "v4.45.6 - THE WEBSITE'S COPY IS WEBSITE UPDATE 114 (setup 1.28.62)\n  - Its copy of the member portal is Website Update 114 (portal 114): memory verses: a new verse every two weeks (the same three at two prayer meetings, each shown as week 1 to 6); Share as text / Share as picture (oldest first) for Messenger. The Disbursing Officer's Release now: grouped by the person who receives the money, with a subtotal each; no breakdown by fund; Due later this period behind a button.\n    Nothing else changed in Beacon Secretary or Beacon Attendance."
   },
   {
    "key": "admin",
