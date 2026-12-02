@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:11:50Z",
+ "updated": "2026-12-02T16:19:30Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.64",
-   "program_version": "4.45.8",
-   "tag": "secretary-v1.28.64",
-   "file": "Beacon_Secretary_Setup_1.28.64.zip",
-   "size": 46529859,
+   "version": "1.28.65",
+   "program_version": "4.45.9",
+   "tag": "secretary-v1.28.65",
+   "file": "Beacon_Secretary_Setup_1.28.65.zip",
+   "size": 46534481,
    "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.64/Beacon_Secretary_Setup_1.28.64.zip",
-   "whats_new": "v4.45.8 - SIX WITNESSES ON THE DEDICATION CERTIFICATE, EACH SIGNS OVER THE PRINTED NAME (setup 1.28.64)\n  - The Certificate of Dedication shows up to 6 witnesses (was 5). Each name is printed under a line for the signature, and\n    the names are spread evenly: 1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3. Fewer witnesses move to fill the\n    space. The parents moved up a little to make room. The PDF and the Word file both. The record still keeps every witness."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.65/Beacon_Secretary_Setup_1.28.65.zip",
+   "whats_new": "v4.45.9 - THE DEDICATION CERTIFICATE: SIGN ABOVE THE NAME, NO LINE (setup 1.28.65)\n  - The parents and the witnesses sign in the space above their printed names; the lines of 4.45.8 are gone. The parents'\n    two names are spread evenly like the witnesses' (1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3), with\n    \"Parents:\" and \"Witnesses:\" on the left. The PDF and the Word file both."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.64",
-   "program_version": "4.45.8",
-   "tag": "attendance-v1.28.64",
-   "file": "Beacon_Attendance_Setup_1.28.64.zip",
-   "size": 46529865,
+   "version": "1.28.65",
+   "program_version": "4.45.9",
+   "tag": "attendance-v1.28.65",
+   "file": "Beacon_Attendance_Setup_1.28.65.zip",
+   "size": 46532359,
    "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.64/Beacon_Attendance_Setup_1.28.64.zip",
-   "whats_new": "v4.45.8 - SIX WITNESSES ON THE DEDICATION CERTIFICATE, EACH SIGNS OVER THE PRINTED NAME (setup 1.28.64)\n  - The Certificate of Dedication shows up to 6 witnesses (was 5). Each name is printed under a line for the signature, and\n    the names are spread evenly: 1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3. Fewer witnesses move to fill the\n    space. The parents moved up a little to make room. The PDF and the Word file both. The record still keeps every witness."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.65/Beacon_Attendance_Setup_1.28.65.zip",
+   "whats_new": "v4.45.9 - THE DEDICATION CERTIFICATE: SIGN ABOVE THE NAME, NO LINE (setup 1.28.65)\n  - The parents and the witnesses sign in the space above their printed names; the lines of 4.45.8 are gone. The parents'\n    two names are spread evenly like the witnesses' (1 to 3 on one row; 4 as 2 and 2, 5 as 3 and 2, 6 as 3 and 3), with\n    \"Parents:\" and \"Witnesses:\" on the left. The PDF and the Word file both."
   },
   {
    "key": "admin",
