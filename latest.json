@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:57:50Z",
+ "updated": "2026-12-03T07:34:21Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.69",
-   "program_version": "4.45.13",
-   "tag": "secretary-v1.28.69",
-   "file": "Beacon_Secretary_Setup_1.28.69.zip",
-   "size": 48278108,
+   "version": "1.28.70",
+   "program_version": "4.45.14",
+   "tag": "secretary-v1.28.70",
+   "file": "Beacon_Secretary_Setup_1.28.70.zip",
+   "size": 48273800,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.69/Beacon_Secretary_Setup_1.28.69.zip",
-   "whats_new": "v4.45.13 - THE USER GUIDE (setup 1.28.69)\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program. Beacon Secretary and Beacon Attendance each have their own guide.\n  - Members: the Member Profile on the right no longer cuts off the start of each line on a 1366-wide screen."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.70/Beacon_Secretary_Setup_1.28.70.zip",
+   "whats_new": "v4.45.14 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 118 (setup 1.28.70)\n  - The website files kept here are Website Update 118 (portal 118, rules 64): a Beacon Presenter code can be requested in\n    Beacon Presenter and approved by the lead pastor in Beacon Pastor (presenter_orders, presenter_settings/shop). Nothing\n    else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.69",
-   "program_version": "4.45.13",
-   "tag": "attendance-v1.28.69",
-   "file": "Beacon_Attendance_Setup_1.28.69.zip",
-   "size": 47454029,
+   "version": "1.28.70",
+   "program_version": "4.45.14",
+   "tag": "attendance-v1.28.70",
+   "file": "Beacon_Attendance_Setup_1.28.70.zip",
+   "size": 47452633,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.69/Beacon_Attendance_Setup_1.28.69.zip",
-   "whats_new": "v4.45.13 - THE USER GUIDE (setup 1.28.69)\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program. Beacon Secretary and Beacon Attendance each have their own guide.\n  - Members: the Member Profile on the right no longer cuts off the start of each line on a 1366-wide screen."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.70/Beacon_Attendance_Setup_1.28.70.zip",
+   "whats_new": "v4.45.14 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 118 (setup 1.28.70)\n  - The website files kept here are Website Update 118 (portal 118, rules 64): a Beacon Presenter code can be requested in\n    Beacon Presenter and approved by the lead pastor in Beacon Pastor (presenter_orders, presenter_settings/shop). Nothing\n    else changed."
   },
   {
    "key": "admin",
@@ -83,9 +83,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-03T04:53:10Z",
-   "sha256": "38ade00ebb89edb8313cee4161a6540c7a3cd4263075e30a7d408e056aa68eba",
-   "size": 1843406
+   "made": "2026-12-03T07:23:56Z",
+   "sha256": "629b3b675406cef7e283f23852a3d347bb0e6f1e936bfe138b44ded417a45b1c",
+   "size": 1843910
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +95,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-03T04:53:10Z",
-   "sha256": "9924203a69c3bfa8fc9992815b774beadc6f3cf1db8fc48bf949395c147e05dd",
-   "size": 2409861
+   "made": "2026-12-03T07:23:56Z",
+   "sha256": "7639d94fd4f49b5bffb618d3b898de40b0d2414ddec2b4649416ecc7c24993be",
+   "size": 2413040
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
