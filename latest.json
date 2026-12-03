@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:04:06Z",
+ "updated": "2026-12-03T00:46:04Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.67",
-   "program_version": "4.45.11",
-   "tag": "secretary-v1.28.67",
-   "file": "Beacon_Secretary_Setup_1.28.67.zip",
-   "size": 46533439,
+   "version": "1.28.68",
+   "program_version": "4.45.12",
+   "tag": "secretary-v1.28.68",
+   "file": "Beacon_Secretary_Setup_1.28.68.zip",
+   "size": 46531214,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.67/Beacon_Secretary_Setup_1.28.67.zip",
-   "whats_new": "v4.45.11 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 116 (setup 1.28.67)\n  - The website files kept here are Website Update 116 (portal 116, rules 62): Beacon Presenter asks for its trial and\n    code through a document (presenter_asks). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.68/Beacon_Secretary_Setup_1.28.68.zip",
+   "whats_new": "v4.45.12 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 117 (setup 1.28.68)\n  - The website files kept here are Website Update 117 (portal 117, rules 63): the lead pastor sets the length of Beacon\n    Presenter's free trial (presenter_settings, presenter_trials). Nothing else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.67",
-   "program_version": "4.45.11",
-   "tag": "attendance-v1.28.67",
-   "file": "Beacon_Attendance_Setup_1.28.67.zip",
-   "size": 46532204,
+   "version": "1.28.68",
+   "program_version": "4.45.12",
+   "tag": "attendance-v1.28.68",
+   "file": "Beacon_Attendance_Setup_1.28.68.zip",
+   "size": 46532796,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.67/Beacon_Attendance_Setup_1.28.67.zip",
-   "whats_new": "v4.45.11 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 116 (setup 1.28.67)\n  - The website files kept here are Website Update 116 (portal 116, rules 62): Beacon Presenter asks for its trial and\n    code through a document (presenter_asks). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.68/Beacon_Attendance_Setup_1.28.68.zip",
+   "whats_new": "v4.45.12 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 117 (setup 1.28.68)\n  - The website files kept here are Website Update 117 (portal 117, rules 63): the lead pastor sets the length of Beacon\n    Presenter's free trial (presenter_settings, presenter_trials). Nothing else changed."
   },
   {
    "key": "admin",
