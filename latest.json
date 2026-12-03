@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:39:28Z",
+ "updated": "2026-12-03T00:04:06Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.66",
-   "program_version": "4.45.10",
-   "tag": "secretary-v1.28.66",
-   "file": "Beacon_Secretary_Setup_1.28.66.zip",
-   "size": 46529355,
-   "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.66/Beacon_Secretary_Setup_1.28.66.zip",
-   "whats_new": "v4.45.10 - THE DEDICATION CERTIFICATE: MORE SPACE UNDER THE MINISTER (setup 1.28.66)\n  - The parents and the witnesses moved a little lower, so there is more space between the officiating minister and the\n    parents (to sign above the parents' names). The second row of witnesses is still well above the gold border."
+   "version": "1.28.67",
+   "program_version": "4.45.11",
+   "tag": "secretary-v1.28.67",
+   "file": "Beacon_Secretary_Setup_1.28.67.zip",
+   "size": 46533439,
+   "date": "2026-12-03",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.67/Beacon_Secretary_Setup_1.28.67.zip",
+   "whats_new": "v4.45.11 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 116 (setup 1.28.67)\n  - The website files kept here are Website Update 116 (portal 116, rules 62): Beacon Presenter asks for its trial and\n    code through a document (presenter_asks). Nothing else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.66",
-   "program_version": "4.45.10",
-   "tag": "attendance-v1.28.66",
-   "file": "Beacon_Attendance_Setup_1.28.66.zip",
-   "size": 46526714,
-   "date": "2026-12-02",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.66/Beacon_Attendance_Setup_1.28.66.zip",
-   "whats_new": "v4.45.10 - THE DEDICATION CERTIFICATE: MORE SPACE UNDER THE MINISTER (setup 1.28.66)\n  - The parents and the witnesses moved a little lower, so there is more space between the officiating minister and the\n    parents (to sign above the parents' names). The second row of witnesses is still well above the gold border."
+   "version": "1.28.67",
+   "program_version": "4.45.11",
+   "tag": "attendance-v1.28.67",
+   "file": "Beacon_Attendance_Setup_1.28.67.zip",
+   "size": 46532204,
+   "date": "2026-12-03",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.67/Beacon_Attendance_Setup_1.28.67.zip",
+   "whats_new": "v4.45.11 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 116 (setup 1.28.67)\n  - The website files kept here are Website Update 116 (portal 116, rules 62): Beacon Presenter asks for its trial and\n    code through a document (presenter_asks). Nothing else changed."
   },
   {
    "key": "admin",
