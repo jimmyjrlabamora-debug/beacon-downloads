@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-03T00:46:04Z",
+ "updated": "2026-12-03T01:05:05Z",
  "apps": [
   {
    "key": "finance",
    "name": "Beacon Finance",
-   "version": "48.23.2",
-   "program_version": "48.23.2",
-   "tag": "finance-v48.23.2",
-   "file": "Beacon_Finance_Setup_48.23.2.zip",
-   "size": 26620112,
-   "date": "2026-11-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.23.2/Beacon_Finance_Setup_48.23.2.zip",
-   "whats_new": "48.23.2  (November 2026)  VIEW RECEIPT SHOWS THE PICTURE AGAIN\n  - Online Giving → View Receipt… opened an empty window: the picture was thrown away as soon as the window opened. It now\n    stays, on Windows and on the Mac.\n  - New: Open full size, to see the receipt in the computer's own picture viewer (to zoom in on the reference number)."
+   "version": "48.23.3",
+   "program_version": "48.23.3",
+   "tag": "finance-v48.23.3",
+   "file": "Beacon_Finance_Setup_48.23.3.zip",
+   "size": 28058470,
+   "date": "2026-12-03",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.23.3/Beacon_Finance_Setup_48.23.3.zip",
+   "whats_new": "48.23.3  (December 2026)  THE USER GUIDE\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
   },
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.68",
-   "program_version": "4.45.12",
-   "tag": "secretary-v1.28.68",
-   "file": "Beacon_Secretary_Setup_1.28.68.zip",
-   "size": 46531214,
+   "version": "1.28.69",
+   "program_version": "4.45.13",
+   "tag": "secretary-v1.28.69",
+   "file": "Beacon_Secretary_Setup_1.28.69.zip",
+   "size": 48278108,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.68/Beacon_Secretary_Setup_1.28.68.zip",
-   "whats_new": "v4.45.12 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 117 (setup 1.28.68)\n  - The website files kept here are Website Update 117 (portal 117, rules 63): the lead pastor sets the length of Beacon\n    Presenter's free trial (presenter_settings, presenter_trials). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.69/Beacon_Secretary_Setup_1.28.69.zip",
+   "whats_new": "v4.45.13 - THE USER GUIDE (setup 1.28.69)\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program. Beacon Secretary and Beacon Attendance each have their own guide.\n  - Members: the Member Profile on the right no longer cuts off the start of each line on a 1366-wide screen."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.68",
-   "program_version": "4.45.12",
-   "tag": "attendance-v1.28.68",
-   "file": "Beacon_Attendance_Setup_1.28.68.zip",
-   "size": 46532796,
+   "version": "1.28.69",
+   "program_version": "4.45.13",
+   "tag": "attendance-v1.28.69",
+   "file": "Beacon_Attendance_Setup_1.28.69.zip",
+   "size": 47454029,
    "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.68/Beacon_Attendance_Setup_1.28.68.zip",
-   "whats_new": "v4.45.12 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 117 (setup 1.28.68)\n  - The website files kept here are Website Update 117 (portal 117, rules 63): the lead pastor sets the length of Beacon\n    Presenter's free trial (presenter_settings, presenter_trials). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.69/Beacon_Attendance_Setup_1.28.69.zip",
+   "whats_new": "v4.45.13 - THE USER GUIDE (setup 1.28.69)\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program. Beacon Secretary and Beacon Attendance each have their own guide.\n  - Members: the Member Profile on the right no longer cuts off the start of each line on a 1366-wide screen."
   },
   {
    "key": "admin",
    "name": "Beacon Admin",
-   "version": "1.32.2",
-   "program_version": "1.32.2",
-   "tag": "admin-v1.32.2",
-   "file": "Beacon_Admin_Setup_1.32.2.zip",
-   "size": 24563617,
-   "date": "2026-11-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.32.2/Beacon_Admin_Setup_1.32.2.zip",
-   "whats_new": "NEW IN 1.32.2: UPDATE NOW INSTALLS AGAIN - Help → Update now did not install on some computers: the program closed and nothing happened (an antivirus program stopped the hidden PowerShell that does the update). It is now a plain batch file (update.cmd), and the program first checks that it started; if it did not, it offers to open the setup itself (Yes, Next, Install; Finish opens the program again). The log is in %TEMP%\\BeaconUpdate\\update.log. Install this version by hand once."
+   "version": "1.32.3",
+   "program_version": "1.32.3",
+   "tag": "admin-v1.32.3",
+   "file": "Beacon_Admin_Setup_1.32.3.zip",
+   "size": 25581320,
+   "date": "2026-12-03",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.32.3/Beacon_Admin_Setup_1.32.3.zip",
+   "whats_new": "NEW IN 1.32.3: THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
   },
   {
    "key": "worship",
    "name": "Beacon Worship & Media",
-   "version": "1.2.2",
-   "program_version": "1.2.2",
-   "tag": "worship-v1.2.2",
-   "file": "Beacon_Worship_Media_Setup_1.2.2.zip",
-   "size": 24241850,
-   "date": "2026-11-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.2.2/Beacon_Worship_Media_Setup_1.2.2.zip",
-   "whats_new": "NEW IN 1.2.2: UPDATE NOW INSTALLS AGAIN - Help → Update now did not install on some computers: the program closed and nothing happened (an antivirus program stopped the hidden PowerShell that does the update). It is now a plain batch file (update.cmd), and the program first checks that it started; if it did not, it offers to open the setup itself (Yes, Next, Install; Finish opens the program again). The log is in %TEMP%\\BeaconUpdate\\update.log. Install this version by hand once."
+   "version": "1.2.3",
+   "program_version": "1.2.3",
+   "tag": "worship-v1.2.3",
+   "file": "Beacon_Worship_Media_Setup_1.2.3.zip",
+   "size": 25679914,
+   "date": "2026-12-03",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.2.3/Beacon_Worship_Media_Setup_1.2.3.zip",
+   "whats_new": "NEW IN 1.2.3: THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
   },
   {
    "key": "camhost",
@@ -73,5 +73,37 @@
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.7.0/BeaconCamHost-Setup-0.7.0.zip",
    "whats_new": ""
   }
- ]
+ ],
+ "guides": {
+  "admin": {
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
+   "made": "2026-12-03T00:54:38Z",
+   "sha256": "d0c48fddae1895d19503f00098d7df67128d941de453a83bc9ee885c22ac3ce2",
+   "size": 1610022
+  },
+  "attendance": {
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
+   "made": "2026-12-03T00:54:38Z",
+   "sha256": "f368b8cf6e60e499febc84a0c756744bc7ffec132fe8fdccad12443a3f0f477f",
+   "size": 1843116
+  },
+  "finance": {
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
+   "made": "2026-12-03T00:54:38Z",
+   "sha256": "b04a438ce26162a63f8ebfa57ce154c7c59df1111e66c4d089349f166ee5684c",
+   "size": 2002174
+  },
+  "secretary": {
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
+   "made": "2026-12-03T00:54:38Z",
+   "sha256": "71116ebfda2f73a2aae411e394dc181c5049b66110138e1719bcdb8a1cff8953",
+   "size": 2410152
+  },
+  "worship": {
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
+   "made": "2026-12-03T00:54:38Z",
+   "sha256": "3a5e94a974fcc947ec135401e8e5ad5fd12ae8e0dfb0075d0fc36916da3d63f9",
+   "size": 1987889
+  }
+ }
 }
