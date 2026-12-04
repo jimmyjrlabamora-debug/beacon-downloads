@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-04T00:59:32Z",
+ "updated": "2026-12-04T14:13:45Z",
  "apps": [
   {
    "key": "finance",
    "name": "Beacon Finance",
-   "version": "48.23.3",
-   "program_version": "48.23.3",
-   "tag": "finance-v48.23.3",
-   "file": "Beacon_Finance_Setup_48.23.3.zip",
-   "size": 28058470,
-   "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.23.3/Beacon_Finance_Setup_48.23.3.zip",
-   "whats_new": "48.23.3  (December 2026)  THE USER GUIDE\n  - THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
+   "version": "48.23.4",
+   "program_version": "48.23.4",
+   "tag": "finance-v48.23.4",
+   "file": "Beacon_Finance_Setup_48.23.4.zip",
+   "size": 28058746,
+   "date": "2026-12-04",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.23.4/Beacon_Finance_Setup_48.23.4.zip",
+   "whats_new": "48.23.4  (December 2026)  THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG\n  - THE DOWNLOAD PAGE - the download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io address still leads there). Help → Check for updates reads it there."
   },
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.74",
-   "program_version": "4.45.18",
-   "tag": "secretary-v1.28.74",
-   "file": "Beacon_Secretary_Setup_1.28.74.zip",
-   "size": 48277395,
+   "version": "1.28.75",
+   "program_version": "4.45.19",
+   "tag": "secretary-v1.28.75",
+   "file": "Beacon_Secretary_Setup_1.28.75.zip",
+   "size": 48284781,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.74/Beacon_Secretary_Setup_1.28.74.zip",
-   "whats_new": "v4.45.18 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 122 (setup 1.28.74)\n  - The website files kept here are Website Update 122 (portal 122, rules 66): only the version number of the portal\n    page changed (Update 122 changes the Cloud Functions, which are not kept here). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.75/Beacon_Secretary_Setup_1.28.75.zip",
+   "whats_new": "v4.45.19 - THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG (setup 1.28.75)\n  - The download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io\n    address still leads there). Help → Check for updates reads it there."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.74",
-   "program_version": "4.45.18",
-   "tag": "attendance-v1.28.74",
-   "file": "Beacon_Attendance_Setup_1.28.74.zip",
-   "size": 47455903,
+   "version": "1.28.75",
+   "program_version": "4.45.19",
+   "tag": "attendance-v1.28.75",
+   "file": "Beacon_Attendance_Setup_1.28.75.zip",
+   "size": 47454403,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.74/Beacon_Attendance_Setup_1.28.74.zip",
-   "whats_new": "v4.45.18 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 122 (setup 1.28.74)\n  - The website files kept here are Website Update 122 (portal 122, rules 66): only the version number of the portal\n    page changed (Update 122 changes the Cloud Functions, which are not kept here). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.75/Beacon_Attendance_Setup_1.28.75.zip",
+   "whats_new": "v4.45.19 - THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG (setup 1.28.75)\n  - The download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io\n    address still leads there). Help → Check for updates reads it there."
   },
   {
    "key": "admin",
    "name": "Beacon Admin",
-   "version": "1.32.3",
-   "program_version": "1.32.3",
-   "tag": "admin-v1.32.3",
-   "file": "Beacon_Admin_Setup_1.32.3.zip",
-   "size": 25581320,
-   "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.32.3/Beacon_Admin_Setup_1.32.3.zip",
-   "whats_new": "NEW IN 1.32.3: THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
+   "version": "1.32.4",
+   "program_version": "1.32.4",
+   "tag": "admin-v1.32.4",
+   "file": "Beacon_Admin_Setup_1.32.4.zip",
+   "size": 25584033,
+   "date": "2026-12-04",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.32.4/Beacon_Admin_Setup_1.32.4.zip",
+   "whats_new": "NEW IN 1.32.4: THE DOWNLOAD PAGE - the download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io address still leads there). Help → Check for updates reads it there."
   },
   {
    "key": "worship",
    "name": "Beacon Worship & Media",
-   "version": "1.2.3",
-   "program_version": "1.2.3",
-   "tag": "worship-v1.2.3",
-   "file": "Beacon_Worship_Media_Setup_1.2.3.zip",
-   "size": 25679914,
-   "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.2.3/Beacon_Worship_Media_Setup_1.2.3.zip",
-   "whats_new": "NEW IN 1.2.3: THE USER GUIDE - Help → Open the User Guide opens a PDF with pictures of every page and the steps to use it (made with made-up names; it opens in the computer's PDF reader and can be printed). It comes inside the setup, and a newer guide is downloaded by itself when the program checks for updates. The download page also has a User Guide link for each program."
+   "version": "1.2.4",
+   "program_version": "1.2.4",
+   "tag": "worship-v1.2.4",
+   "file": "Beacon_Worship_Media_Setup_1.2.4.zip",
+   "size": 25681592,
+   "date": "2026-12-04",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.2.4/Beacon_Worship_Media_Setup_1.2.4.zip",
+   "whats_new": "NEW IN 1.2.4: THE DOWNLOAD PAGE - the download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io address still leads there). Help → Check for updates reads it there."
   },
   {
    "key": "camhost",
@@ -77,33 +77,33 @@
  "guides": {
   "admin": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
-   "made": "2026-12-03T00:54:38Z",
-   "sha256": "d0c48fddae1895d19503f00098d7df67128d941de453a83bc9ee885c22ac3ce2",
-   "size": 1610022
+   "made": "2026-12-04T14:02:25Z",
+   "sha256": "d44336396eb50c8de9d21b083e6c07d5c248a043f22660be148eaabe88691224",
+   "size": 1610096
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-04T00:40:24Z",
-   "sha256": "212327b025f974529573ab8e308df843bb8532b8ef1c4d4fd663a918d4471de8",
-   "size": 1843591
+   "made": "2026-12-04T14:02:25Z",
+   "sha256": "5111e5cf042debe3c5bbf4d9202f3668ab12dec4f933c0fa078bf18289f3b01a",
+   "size": 1843237
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-03T00:54:38Z",
-   "sha256": "b04a438ce26162a63f8ebfa57ce154c7c59df1111e66c4d089349f166ee5684c",
-   "size": 2002174
+   "made": "2026-12-04T14:02:25Z",
+   "sha256": "42fbdff8f85a8ddffebaa4c90e98eccc42fa38a4bf150e7060289d87a497677c",
+   "size": 2001849
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-04T00:40:24Z",
-   "sha256": "1b5a876559edfd05e1ac4ea61e6d7152c83979a0f087d1099351f242eaefe30f",
-   "size": 2409960
+   "made": "2026-12-04T14:02:25Z",
+   "sha256": "c924d1d78617047bf9f11bc7c36125c8bb64f77af7106dd15194bf32790175dd",
+   "size": 2409892
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
-   "made": "2026-12-03T00:54:38Z",
-   "sha256": "3a5e94a974fcc947ec135401e8e5ad5fd12ae8e0dfb0075d0fc36916da3d63f9",
-   "size": 1987889
+   "made": "2026-12-04T14:02:25Z",
+   "sha256": "61cf00c3a74d483e7dbd49b4977a03ad313307939a51c9702b416d7bebf4f967",
+   "size": 1987984
   }
  }
 }
