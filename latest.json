@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:09:56Z",
+ "updated": "2026-12-04T00:35:27Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.72",
-   "program_version": "4.45.16",
-   "tag": "secretary-v1.28.72",
-   "file": "Beacon_Secretary_Setup_1.28.72.zip",
-   "size": 48271500,
+   "version": "1.28.73",
+   "program_version": "4.45.17",
+   "tag": "secretary-v1.28.73",
+   "file": "Beacon_Secretary_Setup_1.28.73.zip",
+   "size": 48278346,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.72/Beacon_Secretary_Setup_1.28.72.zip",
-   "whats_new": "v4.45.16 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 120 (setup 1.28.72)\n  - The website files kept here are Website Update 120 (portal 120, rules 66): the Bible library of Beacon Presenter (free\n    Bibles that the lead pastor adds in Beacon Pastor, and the versions churches ask for). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.73/Beacon_Secretary_Setup_1.28.73.zip",
+   "whats_new": "v4.45.17 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 121 (setup 1.28.73)\n  - The website files kept here are Website Update 121 (portal 121, rules 66): only the version number of the portal\n    page changed (Update 121 changes the Cloud Functions, which are not kept here). Nothing else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.72",
-   "program_version": "4.45.16",
-   "tag": "attendance-v1.28.72",
-   "file": "Beacon_Attendance_Setup_1.28.72.zip",
-   "size": 47449545,
+   "version": "1.28.73",
+   "program_version": "4.45.17",
+   "tag": "attendance-v1.28.73",
+   "file": "Beacon_Attendance_Setup_1.28.73.zip",
+   "size": 47454631,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.72/Beacon_Attendance_Setup_1.28.72.zip",
-   "whats_new": "v4.45.16 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 120 (setup 1.28.72)\n  - The website files kept here are Website Update 120 (portal 120, rules 66): the Bible library of Beacon Presenter (free\n    Bibles that the lead pastor adds in Beacon Pastor, and the versions churches ask for). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.73/Beacon_Attendance_Setup_1.28.73.zip",
+   "whats_new": "v4.45.17 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 121 (setup 1.28.73)\n  - The website files kept here are Website Update 121 (portal 121, rules 66): only the version number of the portal\n    page changed (Update 121 changes the Cloud Functions, which are not kept here). Nothing else changed."
   },
   {
    "key": "admin",
@@ -83,9 +83,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-03T23:55:37Z",
-   "sha256": "045914853d3d1ef974d518045f3dce89cc4e8e25f37bf92db0ab775252d042fb",
-   "size": 1843478
+   "made": "2026-12-04T00:21:45Z",
+   "sha256": "b2dc881253fa6f704ae78495fe880d88bc4112e2ba32bb5829b367f137439048",
+   "size": 1843645
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +95,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-03T23:55:37Z",
-   "sha256": "7ad068aa3287e8e3f571bf03914a757a740c57e9e3513ec050c6ae7b48edd5ee",
-   "size": 2413192
+   "made": "2026-12-04T00:21:45Z",
+   "sha256": "594b6456c45e7ea44d3b4d9c5c20af04b67a04cf0d6a0c592cf9f1ea53aef447",
+   "size": 2409609
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
