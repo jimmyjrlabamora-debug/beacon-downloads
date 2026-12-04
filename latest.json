@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:35:27Z",
+ "updated": "2026-12-04T00:59:32Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.73",
-   "program_version": "4.45.17",
-   "tag": "secretary-v1.28.73",
-   "file": "Beacon_Secretary_Setup_1.28.73.zip",
-   "size": 48278346,
+   "version": "1.28.74",
+   "program_version": "4.45.18",
+   "tag": "secretary-v1.28.74",
+   "file": "Beacon_Secretary_Setup_1.28.74.zip",
+   "size": 48277395,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.73/Beacon_Secretary_Setup_1.28.73.zip",
-   "whats_new": "v4.45.17 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 121 (setup 1.28.73)\n  - The website files kept here are Website Update 121 (portal 121, rules 66): only the version number of the portal\n    page changed (Update 121 changes the Cloud Functions, which are not kept here). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.74/Beacon_Secretary_Setup_1.28.74.zip",
+   "whats_new": "v4.45.18 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 122 (setup 1.28.74)\n  - The website files kept here are Website Update 122 (portal 122, rules 66): only the version number of the portal\n    page changed (Update 122 changes the Cloud Functions, which are not kept here). Nothing else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.73",
-   "program_version": "4.45.17",
-   "tag": "attendance-v1.28.73",
-   "file": "Beacon_Attendance_Setup_1.28.73.zip",
-   "size": 47454631,
+   "version": "1.28.74",
+   "program_version": "4.45.18",
+   "tag": "attendance-v1.28.74",
+   "file": "Beacon_Attendance_Setup_1.28.74.zip",
+   "size": 47455903,
    "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.73/Beacon_Attendance_Setup_1.28.73.zip",
-   "whats_new": "v4.45.17 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 121 (setup 1.28.73)\n  - The website files kept here are Website Update 121 (portal 121, rules 66): only the version number of the portal\n    page changed (Update 121 changes the Cloud Functions, which are not kept here). Nothing else changed."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.74/Beacon_Attendance_Setup_1.28.74.zip",
+   "whats_new": "v4.45.18 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 122 (setup 1.28.74)\n  - The website files kept here are Website Update 122 (portal 122, rules 66): only the version number of the portal\n    page changed (Update 122 changes the Cloud Functions, which are not kept here). Nothing else changed."
   },
   {
    "key": "admin",
@@ -83,9 +83,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-04T00:21:45Z",
-   "sha256": "b2dc881253fa6f704ae78495fe880d88bc4112e2ba32bb5829b367f137439048",
-   "size": 1843645
+   "made": "2026-12-04T00:40:24Z",
+   "sha256": "212327b025f974529573ab8e308df843bb8532b8ef1c4d4fd663a918d4471de8",
+   "size": 1843591
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +95,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-04T00:21:45Z",
-   "sha256": "594b6456c45e7ea44d3b4d9c5c20af04b67a04cf0d6a0c592cf9f1ea53aef447",
-   "size": 2409609
+   "made": "2026-12-04T00:40:24Z",
+   "sha256": "1b5a876559edfd05e1ac4ea61e6d7152c83979a0f087d1099351f242eaefe30f",
+   "size": 2409960
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
