@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:59:11Z",
+ "updated": "2026-12-04T00:04:49Z",
  "apps": [
   {
    "key": "finance",
@@ -16,26 +16,26 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.71",
-   "program_version": "4.45.15",
-   "tag": "secretary-v1.28.71",
-   "file": "Beacon_Secretary_Setup_1.28.71.zip",
-   "size": 48281110,
-   "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.71/Beacon_Secretary_Setup_1.28.71.zip",
-   "whats_new": "v4.45.15 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 119 (setup 1.28.71)\n  - The website files kept here are Website Update 119 (portal 119, rules 65): Request a code in Beacon Presenter is paid\n    like the giving page (the price for each computer, the accounts with a QR with the amount, a picture of the receipt).\n    Nothing else changed."
+   "version": "1.28.72",
+   "program_version": "4.45.16",
+   "tag": "secretary-v1.28.72",
+   "file": "Beacon_Secretary_Setup_1.28.72.zip",
+   "size": 48271500,
+   "date": "2026-12-04",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.72/Beacon_Secretary_Setup_1.28.72.zip",
+   "whats_new": "v4.45.16 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 120 (setup 1.28.72)\n  - The website files kept here are Website Update 120 (portal 120, rules 66): the Bible library of Beacon Presenter (free\n    Bibles that the lead pastor adds in Beacon Pastor, and the versions churches ask for). Nothing else changed."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.71",
-   "program_version": "4.45.15",
-   "tag": "attendance-v1.28.71",
-   "file": "Beacon_Attendance_Setup_1.28.71.zip",
-   "size": 47453470,
-   "date": "2026-12-03",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.71/Beacon_Attendance_Setup_1.28.71.zip",
-   "whats_new": "v4.45.15 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 119 (setup 1.28.71)\n  - The website files kept here are Website Update 119 (portal 119, rules 65): Request a code in Beacon Presenter is paid\n    like the giving page (the price for each computer, the accounts with a QR with the amount, a picture of the receipt).\n    Nothing else changed."
+   "version": "1.28.72",
+   "program_version": "4.45.16",
+   "tag": "attendance-v1.28.72",
+   "file": "Beacon_Attendance_Setup_1.28.72.zip",
+   "size": 47449545,
+   "date": "2026-12-04",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.72/Beacon_Attendance_Setup_1.28.72.zip",
+   "whats_new": "v4.45.16 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 120 (setup 1.28.72)\n  - The website files kept here are Website Update 120 (portal 120, rules 66): the Bible library of Beacon Presenter (free\n    Bibles that the lead pastor adds in Beacon Pastor, and the versions churches ask for). Nothing else changed."
   },
   {
    "key": "admin",
@@ -83,9 +83,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-03T07:48:38Z",
-   "sha256": "46c4c8514b023efee712b70373e66a3e2e159c2c473f54d54ce2edfd2278b71c",
-   "size": 1843171
+   "made": "2026-12-03T23:54:12Z",
+   "sha256": "d7311cdc014bc3b6809c7083daec1426bc88616a41fefc6b64685aa9cadfaa1b",
+   "size": 1843784
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +95,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-03T07:48:38Z",
-   "sha256": "34619c0dab5619e671d294fbaa042ad740a277ed6b11168864da5083d0bc8ffa",
-   "size": 2410128
+   "made": "2026-12-03T23:54:12Z",
+   "sha256": "5f0b561f3496f1b43d4d4fd6827b36eae364f31141dd12bbea7be3c3394800be",
+   "size": 2412836
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
