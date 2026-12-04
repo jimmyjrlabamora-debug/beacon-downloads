@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:04:49Z",
+ "updated": "2026-12-04T00:09:56Z",
  "apps": [
   {
    "key": "finance",
@@ -83,9 +83,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-03T23:54:12Z",
-   "sha256": "d7311cdc014bc3b6809c7083daec1426bc88616a41fefc6b64685aa9cadfaa1b",
-   "size": 1843784
+   "made": "2026-12-03T23:55:37Z",
+   "sha256": "045914853d3d1ef974d518045f3dce89cc4e8e25f37bf92db0ab775252d042fb",
+   "size": 1843478
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +95,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-03T23:54:12Z",
-   "sha256": "5f0b561f3496f1b43d4d4fd6827b36eae364f31141dd12bbea7be3c3394800be",
-   "size": 2412836
+   "made": "2026-12-03T23:55:37Z",
+   "sha256": "7ad068aa3287e8e3f571bf03914a757a740c57e9e3513ec050c6ae7b48edd5ee",
+   "size": 2413192
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
