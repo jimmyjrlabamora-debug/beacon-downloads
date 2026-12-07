@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-04T14:13:45Z",
+ "updated": "2026-12-07T03:34:24Z",
  "apps": [
   {
    "key": "finance",
    "name": "Beacon Finance",
-   "version": "48.23.4",
-   "program_version": "48.23.4",
-   "tag": "finance-v48.23.4",
-   "file": "Beacon_Finance_Setup_48.23.4.zip",
-   "size": 28058746,
-   "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.23.4/Beacon_Finance_Setup_48.23.4.zip",
-   "whats_new": "48.23.4  (December 2026)  THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG\n  - THE DOWNLOAD PAGE - the download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io address still leads there). Help → Check for updates reads it there."
+   "version": "48.24.0",
+   "program_version": "48.24.0",
+   "tag": "finance-v48.24.0",
+   "file": "Beacon_Finance_Setup_48.24.0.zip",
+   "size": 28061765,
+   "date": "2026-12-07",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.24.0/Beacon_Finance_Setup_48.24.0.zip",
+   "whats_new": "48.24.0  (December 2026)  GCASH / BANK SERVICE CHARGES\n  - SERVICE CHARGE - a voucher has a new button, ＋ Service Charge…: the fee of a GCash or bank payment becomes its own line\n    with the category \"Operating Expenses / Bank & Service Charges\" (added once to Settings → Expense Categories). Who pays\n    it: the payment's fund (the department) or Tithes / Operations (before allocation; the monthly record shows it under\n    Operating Expenses). It is taken from the same account as the payment.\n  - THE PORTAL - the Disbursing Officer's Disbursement Slip has a \"GCash / bank service charge\" box (Website Update 123); the\n    charge comes in as its own line and is not counted against the approved request or standing budget.\n  - INTEREST / ADJUSTMENT - a charge can be paid by \"Tithes / Operations (before allocation)\": it is saved as a one-line\n    voucher with the next CV number (a monthly bank fee with no voucher). A charge suggests the service-charge category."
   },
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.75",
-   "program_version": "4.45.19",
-   "tag": "secretary-v1.28.75",
-   "file": "Beacon_Secretary_Setup_1.28.75.zip",
-   "size": 48284781,
-   "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.75/Beacon_Secretary_Setup_1.28.75.zip",
-   "whats_new": "v4.45.19 - THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG (setup 1.28.75)\n  - The download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io\n    address still leads there). Help → Check for updates reads it there."
+   "version": "1.28.76",
+   "program_version": "4.45.20",
+   "tag": "secretary-v1.28.76",
+   "file": "Beacon_Secretary_Setup_1.28.76.zip",
+   "size": 48278770,
+   "date": "2026-12-07",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.76/Beacon_Secretary_Setup_1.28.76.zip",
+   "whats_new": "v4.45.20 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 123 (setup 1.28.76)\n  - The website files kept here are Website Update 123 (portal 123, rules 66): the Disbursement Slip in the member portal\n    may carry a GCash / bank service charge (Beacon Finance 48.24.0). Nothing else changed in this program."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.75",
-   "program_version": "4.45.19",
-   "tag": "attendance-v1.28.75",
-   "file": "Beacon_Attendance_Setup_1.28.75.zip",
-   "size": 47454403,
-   "date": "2026-12-04",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.75/Beacon_Attendance_Setup_1.28.75.zip",
-   "whats_new": "v4.45.19 - THE DOWNLOAD PAGE AT BEACONASSEMBLY.ORG (setup 1.28.75)\n  - The download page is now at https://downloads.beaconassembly.org/ (the church's own address; the old github.io\n    address still leads there). Help → Check for updates reads it there."
+   "version": "1.28.76",
+   "program_version": "4.45.20",
+   "tag": "attendance-v1.28.76",
+   "file": "Beacon_Attendance_Setup_1.28.76.zip",
+   "size": 47460296,
+   "date": "2026-12-07",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.76/Beacon_Attendance_Setup_1.28.76.zip",
+   "whats_new": "v4.45.20 - ITS COPY OF THE WEBSITE: WEBSITE UPDATE 123 (setup 1.28.76)\n  - The website files kept here are Website Update 123 (portal 123, rules 66): the Disbursement Slip in the member portal\n    may carry a GCash / bank service charge (Beacon Finance 48.24.0). Nothing else changed in this program."
   },
   {
    "key": "admin",
@@ -83,21 +83,21 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-04T14:02:25Z",
-   "sha256": "5111e5cf042debe3c5bbf4d9202f3668ab12dec4f933c0fa078bf18289f3b01a",
-   "size": 1843237
+   "made": "2026-12-07T03:23:45Z",
+   "sha256": "692d5e4e496e849fb03d6c09a7a0326f9912eb4c88c90b2ed08e119bd348bb92",
+   "size": 1843228
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-04T14:02:25Z",
-   "sha256": "42fbdff8f85a8ddffebaa4c90e98eccc42fa38a4bf150e7060289d87a497677c",
-   "size": 2001849
+   "made": "2026-12-07T03:23:45Z",
+   "sha256": "c62cf0f859672f2b34b21ea47f4581c7615ac9ebabe6a0dcdb1009bbe0a37aaa",
+   "size": 2002973
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-04T14:02:25Z",
-   "sha256": "c924d1d78617047bf9f11bc7c36125c8bb64f77af7106dd15194bf32790175dd",
-   "size": 2409892
+   "made": "2026-12-07T03:23:45Z",
+   "sha256": "294994928f7de607e4d9448fcf368d1702b67e8a8be31bcf8be71b9918b76a0c",
+   "size": 2410099
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
