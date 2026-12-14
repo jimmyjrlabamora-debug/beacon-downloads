@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:25:49Z",
+ "updated": "2026-12-14T06:46:14Z",
  "apps": [
   {
    "key": "manager",
@@ -11,6 +11,14 @@
    "size": 49042322,
    "date": "2026-12-14",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_Setup_1.0.2.zip",
+   "mac": [
+    {
+     "name": "Beacon_Church_Manager_1.0.2-macOS-AppleSilicon.zip",
+     "size": 85532937,
+     "which": "Apple Silicon",
+     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_1.0.2-macOS-AppleSilicon.zip"
+    }
+   ],
    "whats_new": "NEW IN 1.0.2 — Five church programs in one package: each one opens in its own tab, after signing in."
   },
   {
@@ -23,6 +31,7 @@
    "size": 28070382,
    "date": "2026-12-09",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.25.0/Beacon_Finance_Setup_48.25.0.zip",
+   "mac": [],
    "whats_new": "48.25.0  (December 2026)  A SHORT NOTE ON EVERY BUTTON\n  - HOVER NOTES - rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says\n    what it does or what is inside (for example ＋ Service Charge…, Finalize Month, Link to Existing Slips). Buttons\n    whose word says it all (OK, Cancel, Close, Yes, No) have none. The notes are in app_notes.py; a test makes sure every\n    new button and tab gets one. Nothing else changed: the books are the same."
   },
   {
@@ -35,6 +44,7 @@
    "size": 48285188,
    "date": "2026-12-09",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.78/Beacon_Secretary_Setup_1.28.78.zip",
+   "mac": [],
    "whats_new": "v4.46.0 - A SHORT NOTE ON EVERY BUTTON (setup 1.28.78)\n  - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it\n    does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none. Beacon Secretary\n    and Beacon Attendance both have them (app_notes.py); a test makes sure every new button and tab gets one."
   },
   {
@@ -47,6 +57,7 @@
    "size": 47625591,
    "date": "2026-12-09",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.78/Beacon_Attendance_Setup_1.28.78.zip",
+   "mac": [],
    "whats_new": "v4.46.0 - A SHORT NOTE ON EVERY BUTTON (setup 1.28.78)\n  - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it\n    does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none. Beacon Secretary\n    and Beacon Attendance both have them (app_notes.py); a test makes sure every new button and tab gets one."
   },
   {
@@ -59,6 +70,7 @@
    "size": 25589665,
    "date": "2026-12-09",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.33.0/Beacon_Admin_Setup_1.33.0.zip",
+   "mac": [],
    "whats_new": "NEW IN 1.33.0: A SHORT NOTE ON EVERY BUTTON - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none."
   },
   {
@@ -71,6 +83,7 @@
    "size": 25688191,
    "date": "2026-12-09",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.3.0/Beacon_Worship_Media_Setup_1.3.0.zip",
+   "mac": [],
    "whats_new": "NEW IN 1.3.0: A SHORT NOTE ON EVERY BUTTON - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none."
   },
   {
@@ -83,6 +96,7 @@
    "size": 22657654,
    "date": "2026-11-26",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.7.0/BeaconCamHost-Setup-0.7.0.zip",
+   "mac": [],
    "whats_new": ""
   }
  ],
@@ -95,9 +109,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-14T06:16:06Z",
-   "sha256": "e500067a7cdb2e7821723346cac49f200be466c5c97a56f0448d604f2f3f5b31",
-   "size": 1842899
+   "made": "2026-12-14T06:39:11Z",
+   "sha256": "ccde2f2089f65b4b99205f32da2d5d340bec81eecab04832779aab2482d1eeb0",
+   "size": 1843667
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -107,9 +121,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-14T06:16:06Z",
-   "sha256": "0103f01b2fbc7a368bb0c062b9d8c7e9b0afb2a10cb5a4732a74d62e87e1c18e",
-   "size": 2408292
+   "made": "2026-12-14T06:39:11Z",
+   "sha256": "4c91fdb5405b8e00d66b50d9b33cc70a3055944326b639dd125a182369a2b393",
+   "size": 2408203
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",

@@ -36,7 +36,10 @@
   .btn { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--navy); color: #fff; text-decoration: none;
          font-weight: 700; border-radius: 12px; padding: 13px 16px }
   .btn:hover { background: var(--navy-2) } .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
-  @media (prefers-color-scheme: dark) { .btn { background: var(--gold); color: #1A1305 } .btn:hover { background: #E2B53A } }
+  .btn.mac { background: transparent; color: var(--navy); border: 2px solid var(--navy); margin-top: 8px; padding: 11px 16px }
+  .btn.mac:hover { background: var(--gold-soft) }
+  @media (prefers-color-scheme: dark) { .btn { background: var(--gold); color: #1A1305 } .btn:hover { background: #E2B53A }
+    .btn.mac { background: transparent; color: var(--gold); border-color: var(--gold) } .btn.mac:hover { background: #2A2112 } }
   details { margin-top: 12px; font-size: 14px }
   summary { cursor: pointer; color: var(--muted); font-weight: 600 }
   .new { overflow-wrap: anywhere; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
@@ -67,6 +70,8 @@
         <p class="for">All six church programs in one package: each opens in its own tab, after signing in. One download, one update.</p>
         <div class="meta"><span class="ver">Version 1.0.2</span><span>14 December 2026</span><span>47 MB</span></div>
         <a class="btn" href="https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_Setup_1.0.2.zip" download>Download for Windows</a>
+        <a class="btn mac" href="https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_1.0.2-macOS-AppleSilicon.zip" download>Download for Mac (Apple Silicon) · 82 MB</a>
+        <p class="for">On a Mac, the first time: hold <b>Control</b>, click the app, then <b>Open</b> (it is made by the church, not by a company Apple knows).</p>
         <details><summary>What is new</summary><div class="new"><b>NEW IN 1.0.2 — Five church programs in one package: each one opens in its own tab, after signing in.</b></div></details>
       </article>
       <article class="card" id="finance">
@@ -124,6 +129,8 @@
         <li>Open the downloaded <b>.zip</b> file: right-click it → <b>Extract All</b>.</li>
         <li>Double-click the <b>Setup</b> file inside, then <b>Yes</b>, <b>Next</b> and <b>Install</b>.</li>
         <li>Already installed? Run the new setup the same way. It updates the program and <b>keeps the church records</b>.</li>
+        <li><b>On a Mac</b> (Beacon Church Manager): open the downloaded .zip, drag the app into <b>Applications</b>, then
+          hold <b>Control</b>, click it and choose <b>Open</b> the first time.</li>
       </ol>
       <div class="note">If Windows says <b>“Windows protected your PC”</b>, click <b>More info</b>, then <b>Run anyway</b>. It appears because these
         programs are made by the church, not by a large company.</div>
