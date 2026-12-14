@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T04:59:07Z",
+ "updated": "2026-12-14T06:25:49Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.1",
-   "program_version": "1.0.1",
-   "tag": "manager-v1.0.1",
-   "file": "Beacon_Church_Manager_Setup_1.0.1.zip",
-   "size": 49041858,
+   "version": "1.0.2",
+   "program_version": "1.0.2",
+   "tag": "manager-v1.0.2",
+   "file": "Beacon_Church_Manager_Setup_1.0.2.zip",
+   "size": 49042322,
    "date": "2026-12-14",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.1/Beacon_Church_Manager_Setup_1.0.1.zip",
-   "whats_new": "NEW IN 1.0.1 — Five church programs in one package: each one opens in its own tab, after signing in."
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_Setup_1.0.2.zip",
+   "whats_new": "NEW IN 1.0.2 — Five church programs in one package: each one opens in its own tab, after signing in."
   },
   {
    "key": "finance",
@@ -95,9 +95,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-14T04:50:28Z",
-   "sha256": "ab82b933282200a4530126b633106dd2195d467f841f04d94545b98993fdc7d1",
-   "size": 1843699
+   "made": "2026-12-14T06:16:06Z",
+   "sha256": "e500067a7cdb2e7821723346cac49f200be466c5c97a56f0448d604f2f3f5b31",
+   "size": 1842899
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -107,9 +107,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-14T04:50:28Z",
-   "sha256": "6066ebe0752174e3cf4bb162c0021c6deb3c698bda93923d08a62de6cecf95c2",
-   "size": 2408420
+   "made": "2026-12-14T06:16:06Z",
+   "sha256": "0103f01b2fbc7a368bb0c062b9d8c7e9b0afb2a10cb5a4732a74d62e87e1c18e",
+   "size": 2408292
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
