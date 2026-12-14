@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-13T06:18:37Z",
+ "updated": "2026-12-14T04:49:12Z",
  "apps": [
+  {
+   "key": "manager",
+   "name": "Beacon Church Manager",
+   "version": "1.0.0",
+   "program_version": "1.0.0",
+   "tag": "manager-v1.0.0",
+   "file": "Beacon_Church_Manager_Setup_1.0.0.zip",
+   "size": 49044718,
+   "date": "2026-12-14",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.0/Beacon_Church_Manager_Setup_1.0.0.zip",
+   "whats_new": "NEW IN 1.0.0 — The church's six programs in one package: each one opens in its own tab, after signing in."
+  },
   {
    "key": "finance",
    "name": "Beacon Finance",
@@ -83,9 +95,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-13T06:13:19Z",
-   "sha256": "2ed93d475b43642d6e606ba3b75027bae1532da84ee5bb02f9fbf12a8c9b1529",
-   "size": 1843631
+   "made": "2026-12-14T04:37:32Z",
+   "sha256": "524a79a1353557c2da7f447ee54e317c90f0a67e1796d3b5c00c70facca34d0c",
+   "size": 1843150
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -95,9 +107,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-13T06:13:19Z",
-   "sha256": "4c91fdb5405b8e00d66b50d9b33cc70a3055944326b639dd125a182369a2b393",
-   "size": 2408203
+   "made": "2026-12-14T04:37:32Z",
+   "sha256": "8aa92f804ee75b29ff2d21b12ec945a7f94041e687b6b7b22c25f336395e7aa1",
+   "size": 2408709
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
