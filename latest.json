@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:08:49Z",
+ "updated": "2026-12-16T16:33:31Z",
  "apps": [
   {
    "key": "manager",
@@ -30,28 +30,28 @@
   {
    "key": "secretary",
    "name": "Beacon Secretary",
-   "version": "1.28.78",
-   "program_version": "4.46.0",
-   "tag": "secretary-v1.28.78",
-   "file": "Beacon_Secretary_Setup_1.28.78.zip",
-   "size": 48285188,
-   "date": "2026-12-09",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.78/Beacon_Secretary_Setup_1.28.78.zip",
+   "version": "1.28.79",
+   "program_version": "4.47.0",
+   "tag": "secretary-v1.28.79",
+   "file": "Beacon_Secretary_Setup_1.28.79.zip",
+   "size": 46550140,
+   "date": "2026-12-16",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.79/Beacon_Secretary_Setup_1.28.79.zip",
    "mac": [],
-   "whats_new": "v4.46.0 - A SHORT NOTE ON EVERY BUTTON (setup 1.28.78)\n  - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it\n    does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none. Beacon Secretary\n    and Beacon Attendance both have them (app_notes.py); a test makes sure every new button and tab gets one."
+   "whats_new": "v4.47.0 - HOUSEHOLDS: THE CHURCH'S FAMILIES (setup 1.28.79)\n  - Members → Family… now opens with the tab Households: every household of the church, with its members and their roles\n    (head of household, spouse, child, parent, other relative, other). New household…, Rename…, Delete household,\n    Add to household…, Change role…, Remove from household. A person is in one household only (moving them asks first).\n    Family… works with no member chosen too (then only the households).\n  - Family check-in is now one tick on a household: Uses family check-in. While it is ticked, the head of household, the\n    spouse and a parent can check in the household's children on their phones (member portal), as before with a pickup\n    code. The household makes and takes away those links by itself when people or roles change; untick it and they go.\n    The member's own tab Children and guardians stays, for someone the household does not cover (an aunt in another house).\n  - The families that already used family check-in became households by themselves (the father as head of household),\n    with Uses family check-in ticked; their links were kept. Please check their roles.\n  - Beacon Secretary on the phone has a Households tab (Website Update 126): the list, and each household's members and\n    their roles. Only the office officers can see it. Households are part of the Google Drive sync.\n  - Its copy of the website is Website Update 126 (portal 126, rules 68 as before)."
   },
   {
    "key": "attendance",
    "name": "Beacon Attendance",
-   "version": "1.28.78",
-   "program_version": "4.46.0",
-   "tag": "attendance-v1.28.78",
-   "file": "Beacon_Attendance_Setup_1.28.78.zip",
-   "size": 47625591,
-   "date": "2026-12-09",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.78/Beacon_Attendance_Setup_1.28.78.zip",
+   "version": "1.28.79",
+   "program_version": "4.47.0",
+   "tag": "attendance-v1.28.79",
+   "file": "Beacon_Attendance_Setup_1.28.79.zip",
+   "size": 46547086,
+   "date": "2026-12-16",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.79/Beacon_Attendance_Setup_1.28.79.zip",
    "mac": [],
-   "whats_new": "v4.46.0 - A SHORT NOTE ON EVERY BUTTON (setup 1.28.78)\n  - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it\n    does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none. Beacon Secretary\n    and Beacon Attendance both have them (app_notes.py); a test makes sure every new button and tab gets one."
+   "whats_new": "v4.47.0 - HOUSEHOLDS: THE CHURCH'S FAMILIES (setup 1.28.79)\n  - Members → Family… now opens with the tab Households: every household of the church, with its members and their roles\n    (head of household, spouse, child, parent, other relative, other). New household…, Rename…, Delete household,\n    Add to household…, Change role…, Remove from household. A person is in one household only (moving them asks first).\n    Family… works with no member chosen too (then only the households).\n  - Family check-in is now one tick on a household: Uses family check-in. While it is ticked, the head of household, the\n    spouse and a parent can check in the household's children on their phones (member portal), as before with a pickup\n    code. The household makes and takes away those links by itself when people or roles change; untick it and they go.\n    The member's own tab Children and guardians stays, for someone the household does not cover (an aunt in another house).\n  - The families that already used family check-in became households by themselves (the father as head of household),\n    with Uses family check-in ticked; their links were kept. Please check their roles.\n  - Beacon Secretary on the phone has a Households tab (Website Update 126): the list, and each household's members and\n    their roles. Only the office officers can see it. Households are part of the Google Drive sync.\n  - Its copy of the website is Website Update 126 (portal 126, rules 68 as before)."
   },
   {
    "key": "admin",
