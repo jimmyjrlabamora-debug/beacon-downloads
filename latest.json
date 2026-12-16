@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-16T15:26:56Z",
+ "updated": "2026-12-16T16:08:49Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.7",
-   "program_version": "1.0.7",
-   "tag": "manager-v1.0.7",
-   "file": "Beacon_Church_Manager_Setup_1.0.7.zip",
-   "size": 49050425,
+   "version": "1.0.8",
+   "program_version": "1.0.8",
+   "tag": "manager-v1.0.8",
+   "file": "Beacon_Church_Manager_Setup_1.0.8.zip",
+   "size": 49049654,
    "date": "2026-12-16",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.7/Beacon_Church_Manager_Setup_1.0.7.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.8/Beacon_Church_Manager_Setup_1.0.8.zip",
    "mac": [],
    "whats_new": "NEW IN 1.0.2 — Five church programs in one package: each one opens in its own tab, after signing in."
   },
