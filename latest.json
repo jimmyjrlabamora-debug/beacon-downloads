@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-14T06:53:51Z",
+ "updated": "2026-12-16T05:06:24Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.2",
-   "program_version": "1.0.2",
-   "tag": "manager-v1.0.2",
-   "file": "Beacon_Church_Manager_Setup_1.0.2.zip",
-   "size": 49042322,
-   "date": "2026-12-14",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_Setup_1.0.2.zip",
+   "version": "1.0.3",
+   "program_version": "1.0.3",
+   "tag": "manager-v1.0.3",
+   "file": "Beacon_Church_Manager_Setup_1.0.3.zip",
+   "size": 49046230,
+   "date": "2026-12-16",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.3/Beacon_Church_Manager_Setup_1.0.3.zip",
    "mac": [
     {
-     "name": "Beacon_Church_Manager_1.0.2-macOS-AppleSilicon.zip",
-     "size": 85532937,
+     "name": "Beacon_Church_Manager_1.0.3-macOS-AppleSilicon.zip",
+     "size": 92409610,
      "which": "Apple Silicon",
-     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.2/Beacon_Church_Manager_1.0.2-macOS-AppleSilicon.zip"
+     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.3/Beacon_Church_Manager_1.0.3-macOS-AppleSilicon.zip"
     }
    ],
    "whats_new": "NEW IN 1.0.2 — Five church programs in one package: each one opens in its own tab, after signing in."
