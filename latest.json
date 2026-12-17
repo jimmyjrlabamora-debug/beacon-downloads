@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:01:46Z",
+ "updated": "2026-12-17T07:46:11Z",
  "apps": [
   {
    "key": "manager",
@@ -15,6 +15,7 @@
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
      "size": 92439460,
+     "version": "",
      "which": "Apple Silicon",
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
