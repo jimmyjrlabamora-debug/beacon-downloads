@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-17T02:36:26Z",
+ "updated": "2026-12-17T04:23:15Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.11",
-   "program_version": "1.0.11",
-   "tag": "manager-v1.0.11",
-   "file": "Beacon_Church_Manager_Setup_1.0.11.zip",
-   "size": 49062726,
+   "version": "1.0.12",
+   "program_version": "1.0.12",
+   "tag": "manager-v1.0.12",
+   "file": "Beacon_Church_Manager_Setup_1.0.12.zip",
+   "size": 49059604,
    "date": "2026-12-17",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.11/Beacon_Church_Manager_Setup_1.0.11.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_Setup_1.0.12.zip",
    "mac": [
     {
-     "name": "Beacon_Church_Manager_1.0.11-macOS-AppleSilicon.zip",
-     "size": 92438399,
+     "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
+     "size": 92439460,
      "which": "Apple Silicon",
-     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.11/Beacon_Church_Manager_1.0.11-macOS-AppleSilicon.zip"
+     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.11 — THE WINDOW IS NOW BORN INSIDE ITS TAB (Windows). Until now the tab waited for the program to make"
+   "whats_new": "NEW IN 1.0.12 — The package carries Beacon Finance 48.25.1, Beacon Admin 1.33.1, Beacon Worship & Media 1.3.1 and"
   },
   {
    "key": "finance",
    "name": "Beacon Finance",
-   "version": "48.25.0",
-   "program_version": "48.25.0",
-   "tag": "finance-v48.25.0",
-   "file": "Beacon_Finance_Setup_48.25.0.zip",
-   "size": 28070382,
-   "date": "2026-12-09",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.25.0/Beacon_Finance_Setup_48.25.0.zip",
+   "version": "48.25.1",
+   "program_version": "48.25.1",
+   "tag": "finance-v48.25.1",
+   "file": "Beacon_Finance_Setup_48.25.1.zip",
+   "size": 26632943,
+   "date": "2026-12-17",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.25.1/Beacon_Finance_Setup_48.25.1.zip",
    "mac": [],
-   "whats_new": "48.25.0  (December 2026)  A SHORT NOTE ON EVERY BUTTON\n  - HOVER NOTES - rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says\n    what it does or what is inside (for example ＋ Service Charge…, Finalize Month, Link to Existing Slips). Buttons\n    whose word says it all (OK, Cancel, Close, Yes, No) have none. The notes are in app_notes.py; a test makes sure every\n    new button and tab gets one. Nothing else changed: the books are the same."
+   "whats_new": "48.25.1  (December 2026)  THE MENU ON THE LEFT, ON WINDOWS\n  - Drawing a row of the menu on the left asked Windows for the row's height and was handed it in a form it could not\n    read, so the row was left undrawn (the same fault Beacon Secretary had in 4.47.1: winfo_pixels, not int(), in the\n    shared nav_menu.py). Nothing changed on a Mac, where the height always came back as a plain number. Nothing else\n    changed: the books are the same."
   },
   {
    "key": "secretary",
@@ -63,28 +63,28 @@
   {
    "key": "admin",
    "name": "Beacon Admin",
-   "version": "1.33.0",
-   "program_version": "1.33.0",
-   "tag": "admin-v1.33.0",
-   "file": "Beacon_Admin_Setup_1.33.0.zip",
-   "size": 25589665,
-   "date": "2026-12-09",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.33.0/Beacon_Admin_Setup_1.33.0.zip",
+   "version": "1.33.1",
+   "program_version": "1.33.1",
+   "tag": "admin-v1.33.1",
+   "file": "Beacon_Admin_Setup_1.33.1.zip",
+   "size": 24568134,
+   "date": "2026-12-17",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/admin-v1.33.1/Beacon_Admin_Setup_1.33.1.zip",
    "mac": [],
-   "whats_new": "NEW IN 1.33.0: A SHORT NOTE ON EVERY BUTTON - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none."
+   "whats_new": "NEW IN 1.33.1: THE MENU ON THE LEFT, ON WINDOWS - the menu on the left no longer misbehaves on Windows: drawing a row asked Windows for the row's height and was handed it in a form it could not read, so the row was left undrawn (winfo_pixels instead of int(), in the shared nav_menu.py — the same fault Beacon Secretary had). Nothing changed on a Mac, where the height always came back as a plain number. Nothing else changed."
   },
   {
    "key": "worship",
    "name": "Beacon Worship & Media",
-   "version": "1.3.0",
-   "program_version": "1.3.0",
-   "tag": "worship-v1.3.0",
-   "file": "Beacon_Worship_Media_Setup_1.3.0.zip",
-   "size": 25688191,
-   "date": "2026-12-09",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.3.0/Beacon_Worship_Media_Setup_1.3.0.zip",
+   "version": "1.3.1",
+   "program_version": "1.3.1",
+   "tag": "worship-v1.3.1",
+   "file": "Beacon_Worship_Media_Setup_1.3.1.zip",
+   "size": 24245540,
+   "date": "2026-12-17",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/worship-v1.3.1/Beacon_Worship_Media_Setup_1.3.1.zip",
    "mac": [],
-   "whats_new": "NEW IN 1.3.0: A SHORT NOTE ON EVERY BUTTON - Rest the mouse on a button, a tab or a page of the menu on the left: after a moment a short note says what it does or what is inside. Buttons whose word says it all (OK, Cancel, Close, Yes, No) have none."
+   "whats_new": "NEW IN 1.3.1: THE MENU ON THE LEFT, ON WINDOWS - the menu on the left no longer misbehaves on Windows: drawing a row asked Windows for the row's height and was handed it in a form it could not read, so the row was left undrawn (winfo_pixels instead of int(), in the shared nav_menu.py — the same fault Beacon Secretary had). Nothing changed on a Mac, where the height always came back as a plain number. Nothing else changed."
   },
   {
    "key": "camhost",
