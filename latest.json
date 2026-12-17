@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-17T01:02:12Z",
+ "updated": "2026-12-17T02:36:26Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.9",
-   "program_version": "1.0.9",
-   "tag": "manager-v1.0.9",
-   "file": "Beacon_Church_Manager_Setup_1.0.9.zip",
-   "size": 49053348,
+   "version": "1.0.11",
+   "program_version": "1.0.11",
+   "tag": "manager-v1.0.11",
+   "file": "Beacon_Church_Manager_Setup_1.0.11.zip",
+   "size": 49062726,
    "date": "2026-12-17",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.9/Beacon_Church_Manager_Setup_1.0.9.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.11/Beacon_Church_Manager_Setup_1.0.11.zip",
    "mac": [
     {
-     "name": "Beacon_Church_Manager_1.0.9-macOS-AppleSilicon.zip",
-     "size": 92436287,
+     "name": "Beacon_Church_Manager_1.0.11-macOS-AppleSilicon.zip",
+     "size": 92438399,
      "which": "Apple Silicon",
-     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.9/Beacon_Church_Manager_1.0.9-macOS-AppleSilicon.zip"
+     "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.11/Beacon_Church_Manager_1.0.11-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.9 — The package now carries Beacon Secretary 4.47.1 (on Windows its home page, the menu on the left and the"
+   "whats_new": "NEW IN 1.0.11 — THE WINDOW IS NOW BORN INSIDE ITS TAB (Windows). Until now the tab waited for the program to make"
   },
   {
    "key": "finance",
