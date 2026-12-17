@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:23:15Z",
+ "updated": "2026-12-17T06:01:46Z",
  "apps": [
   {
    "key": "manager",
@@ -103,33 +103,33 @@
  "guides": {
   "admin": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
-   "made": "2026-12-09T16:30:16Z",
-   "sha256": "216eb13f124ae331b67bebf4c76fac98c05c098a683b369704a04c46ff56e36d",
-   "size": 1609892
+   "made": "2026-12-17T05:34:01Z",
+   "sha256": "a112b1b07f9099d06442261796d78cff52202cdfd549af92c92991f49e3e745e",
+   "size": 1609888
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-14T06:48:01Z",
-   "sha256": "b6bdd1b2d90fd147a482222144a6898dd1949d4f0c74a8576285edf672b8bf08",
-   "size": 1843706
+   "made": "2026-12-17T05:34:01Z",
+   "sha256": "1e886c820d28ef0a0c8bedb414a9765f3d530a00eb4cc04cbbedcb343f1bd3ec",
+   "size": 1843140
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-09T16:30:16Z",
-   "sha256": "7ce915abbae28ceb0ed5c7298fc0794fdd355e4f1b425e9dd4f84f9f862f9c2c",
-   "size": 2002739
+   "made": "2026-12-17T05:34:01Z",
+   "sha256": "aeb659594de232664b741a64043683dde4fae0547a58d779c94f91a0d521ce90",
+   "size": 2002444
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-14T06:48:01Z",
-   "sha256": "437674e0041f392c5a53aa6994597d5dbbe02b20f530832fa9a46ccdd0aa1c36",
-   "size": 2408742
+   "made": "2026-12-17T05:34:01Z",
+   "sha256": "06e4869b1440619769462ce9cdb159e25231c2b9e3d0eadeec88a8769fd0507d",
+   "size": 2429495
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
-   "made": "2026-12-09T16:30:16Z",
-   "sha256": "a037aa14564c6f42ffba9893132b5c05875b756bd12d07c546c47339a9dedcb6",
-   "size": 1988132
+   "made": "2026-12-17T05:34:01Z",
+   "sha256": "53ecfae86ebb8b4c44c534696af40994500be24291d56e51e6c359085beeab39",
+   "size": 1988126
   }
  }
 }
