@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:13:41Z",
+ "updated": "2026-12-22T14:12:39Z",
  "apps": [
   {
    "key": "manager",
@@ -90,13 +90,13 @@
   {
    "key": "camhost",
    "name": "Beacon Cam Host",
-   "version": "0.8.0",
-   "program_version": "0.8.0",
-   "tag": "camhost-v0.8.0",
-   "file": "BeaconCamHost-Setup-0.8.0.zip",
-   "size": 22676221,
+   "version": "0.8.1",
+   "program_version": "0.8.1",
+   "tag": "camhost-v0.8.1",
+   "file": "BeaconCamHost-Setup-0.8.1.zip",
+   "size": 22676162,
    "date": "2026-12-22",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.8.0/BeaconCamHost-Setup-0.8.0.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.8.1/BeaconCamHost-Setup-0.8.1.zip",
    "mac": [],
    "whats_new": ""
   }
@@ -111,8 +111,8 @@
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
    "made": "2026-12-22T01:22:07Z",
-   "sha256": "763ac2abdfd44bd1dddfadcecc01d251e523a41a1d8bfd9f7d86fad368148a25",
-   "size": 1842788
+   "sha256": "f8cd17bc88794af320f2a96230d5179afe8bcf6bbab53e1015f55bcb640f1c28",
+   "size": 1843123
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -123,8 +123,8 @@
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
    "made": "2026-12-22T01:22:07Z",
-   "sha256": "d1e7d74e64982ffda4dbb12e7a2da3c1aa6ea3d4800f6374721b9f886cf8d10d",
-   "size": 2429089
+   "sha256": "30daf2c1922440ae698399394380a8e450ac024580e3d5c68aa9dcc42dc743f6",
+   "size": 2429283
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
