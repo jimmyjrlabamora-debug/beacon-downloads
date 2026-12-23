@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:06:13Z",
+ "updated": "2026-12-23T00:18:49Z",
  "apps": [
   {
    "key": "manager",
@@ -90,13 +90,13 @@
   {
    "key": "camhost",
    "name": "Beacon Cam Host",
-   "version": "0.11.0",
-   "program_version": "0.11.0",
-   "tag": "camhost-v0.11.0",
-   "file": "BeaconCamHost-Setup-0.11.0.zip",
-   "size": 22706735,
-   "date": "2026-12-22",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.11.0/BeaconCamHost-Setup-0.11.0.zip",
+   "version": "0.12.0",
+   "program_version": "0.12.0",
+   "tag": "camhost-v0.12.0",
+   "file": "BeaconCamHost-Setup-0.12.0.zip",
+   "size": 22709287,
+   "date": "2026-12-23",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.12.0/BeaconCamHost-Setup-0.12.0.zip",
    "mac": [],
    "whats_new": ""
   }
@@ -110,9 +110,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-22T01:22:07Z",
-   "sha256": "bb614226d8486714db32a665dfd44f060a6fb9741a5e5ad7300ee819aad899c3",
-   "size": 1843132
+   "made": "2026-12-23T00:07:33Z",
+   "sha256": "81d2bd4855c9cc9262c47788c4e2335a5bf06eb273375aa570e604bbe354b4d7",
+   "size": 1843044
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -122,9 +122,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-22T01:22:07Z",
-   "sha256": "fa4fe391c7381faaf502875f8d9d73a98c6b7b08b82b8d37319767ea90f5bbc2",
-   "size": 2429402
+   "made": "2026-12-23T00:07:33Z",
+   "sha256": "88e4ae6e2098b39c7d582455e322f3a620caa5a7abf7f73ea66aeb8ba167c7e0",
+   "size": 2429318
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
