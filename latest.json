@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:33:51Z",
+ "updated": "2026-12-23T07:17:27Z",
  "apps": [
   {
    "key": "manager",
@@ -90,13 +90,13 @@
   {
    "key": "camhost",
    "name": "Beacon Cam Host",
-   "version": "0.15.0",
-   "program_version": "0.15.0",
-   "tag": "camhost-v0.15.0",
-   "file": "BeaconCamHost-Setup-0.15.0.zip",
-   "size": 22709838,
+   "version": "0.26.0",
+   "program_version": "0.26.0",
+   "tag": "camhost-v0.26.0",
+   "file": "BeaconCamHost-Setup-0.26.0.zip",
+   "size": 22713424,
    "date": "2026-12-23",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.15.0/BeaconCamHost-Setup-0.15.0.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.26.0/BeaconCamHost-Setup-0.26.0.zip",
    "mac": [],
    "whats_new": ""
   }
@@ -110,9 +110,9 @@
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
-   "made": "2026-12-23T01:24:30Z",
-   "sha256": "f145edc0ae17b634e432461a57c1d10ca1bee3d28ee15e22218ea41cbedf39ac",
-   "size": 1842728
+   "made": "2026-12-23T03:18:13Z",
+   "sha256": "59271581bdfa367d47652b52a2fb36cd2f4b69545df39a5bc07dbe1aa33734e9",
+   "size": 1843304
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
@@ -122,9 +122,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-23T01:24:30Z",
-   "sha256": "723cddeb476e73d4371ecf4867f0bc7880ce92adda086697237ef0d0820e2aba",
-   "size": 2429323
+   "made": "2026-12-23T03:18:13Z",
+   "sha256": "535ee50dae3691ff9dfdd42958f63db3a8a1fab0dbb1fae0d2b551798029e4a4",
+   "size": 2429150
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
