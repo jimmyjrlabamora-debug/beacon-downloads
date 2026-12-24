@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T07:17:27Z",
+ "updated": "2026-12-24T03:12:45Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.13",
-   "program_version": "1.0.13",
-   "tag": "manager-v1.0.13",
-   "file": "Beacon_Church_Manager_Setup_1.0.13.zip",
-   "size": 49067400,
-   "date": "2026-12-21",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.13/Beacon_Church_Manager_Setup_1.0.13.zip",
+   "version": "1.0.14",
+   "program_version": "1.0.14",
+   "tag": "manager-v1.0.14",
+   "file": "Beacon_Church_Manager_Setup_1.0.14.zip",
+   "size": 49512922,
+   "date": "2026-12-24",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.14/Beacon_Church_Manager_Setup_1.0.14.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,7 +20,14 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.13 — The package carries Beacon Pastor 1.25.0 (codes for Beacon Presenter approved on the phone or sent by"
+   "whats_new": "NEW IN 1.0.14 — SIGNED CERTIFICATES, YOUR OWN CERTIFICATE DESIGN, AND ONE PROGRAM FOR EVERYTHING\n- Beacon Secretary 4.48.0: the pastor, the parents and the witnesses sign certificates, letters and resolutions with a finger on their phones. The pastor's signature goes on only with a tap on Sign on the pastor's own phone, each time. After Mark done, the parents download the signed certificate in their portal.\n- Beacon Secretary: Certificate design… and Page design… change the logo, the header, the title, the words, the fonts, their size and colour, and where each part stands (drag it). A design made in Canva can be the paper.\n- Beacon Pastor 1.26.0: it carries Website Update 128, which the signatures need: click Publish Everything once. Edit in Secretary, Giving in Finance and the other Open buttons open a tab of Beacon Church Manager.\n- The church's programs are updated in Beacon Church Manager only. The page of a new tab says which separate programs are still on the computer, and helps to take them off; the church records stay.\n- A tab does not open while the separate program with the same records is open. The Updates window shows what is new.\n- Beacon Finance 48.26.0, Beacon Admin 1.34.0 and Beacon Worship & Media 1.4.0: their Help page says how they are updated now.",
+   "carries": {
+    "pastor": "1.26.0",
+    "secretary": "4.48.0",
+    "finance": "48.26.0",
+    "admin": "1.34.0",
+    "worship": "1.4.0"
+   }
   },
   {
    "key": "finance",
@@ -33,7 +40,7 @@
    "date": "2026-12-17",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/finance-v48.25.1/Beacon_Finance_Setup_48.25.1.zip",
    "mac": [],
-   "whats_new": "48.25.1  (December 2026)  THE MENU ON THE LEFT, ON WINDOWS\n  - Drawing a row of the menu on the left asked Windows for the row's height and was handed it in a form it could not\n    read, so the row was left undrawn (the same fault Beacon Secretary had in 4.47.1: winfo_pixels, not int(), in the\n    shared nav_menu.py). Nothing changed on a Mac, where the height always came back as a plain number. Nothing else\n    changed: the books are the same."
+   "whats_new": "48.25.1  (December 2026)  THE MENU ON THE LEFT, ON WINDOWS\n- Drawing a row of the menu on the left asked Windows for the row's height and was handed it in a form it could not read, so the row was left undrawn (the same fault Beacon Secretary had in 4.47.1: winfo_pixels, not int(), in the shared nav_menu.py). Nothing changed on a Mac, where the height always came back as a plain number. Nothing else changed: the books are the same."
   },
   {
    "key": "secretary",
@@ -46,7 +53,7 @@
    "date": "2026-12-21",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/secretary-v1.28.82/Beacon_Secretary_Setup_1.28.82.zip",
    "mac": [],
-   "whats_new": "v4.47.3 - ITS COPY OF THE WEBSITE IS WEBSITE UPDATE 127 (setup 1.28.82)\n  - Portal 127, rules 69: Beacon Presenter's requests on the pastor's phone. Nothing changed in Beacon Secretary or\n    Beacon Attendance itself."
+   "whats_new": "v4.47.3 - ITS COPY OF THE WEBSITE IS WEBSITE UPDATE 127 (setup 1.28.82)\n- Portal 127, rules 69: Beacon Presenter's requests on the pastor's phone. Nothing changed in Beacon Secretary or Beacon Attendance itself."
   },
   {
    "key": "attendance",
@@ -59,7 +66,7 @@
    "date": "2026-12-21",
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/attendance-v1.28.82/Beacon_Attendance_Setup_1.28.82.zip",
    "mac": [],
-   "whats_new": "v4.47.3 - ITS COPY OF THE WEBSITE IS WEBSITE UPDATE 127 (setup 1.28.82)\n  - Portal 127, rules 69: Beacon Presenter's requests on the pastor's phone. Nothing changed in Beacon Secretary or\n    Beacon Attendance itself."
+   "whats_new": "v4.47.3 - ITS COPY OF THE WEBSITE IS WEBSITE UPDATE 127 (setup 1.28.82)\n- Portal 127, rules 69: Beacon Presenter's requests on the pastor's phone. Nothing changed in Beacon Secretary or Beacon Attendance itself."
   },
   {
    "key": "admin",
@@ -104,9 +111,9 @@
  "guides": {
   "admin": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
-   "made": "2026-12-17T05:34:01Z",
-   "sha256": "a112b1b07f9099d06442261796d78cff52202cdfd549af92c92991f49e3e745e",
-   "size": 1609888
+   "made": "2026-12-24T03:07:31Z",
+   "sha256": "a3d0511134783873efad3c8a89c83a8eb16c0cfefa74e062d29993bff58e673d",
+   "size": 1599051
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
@@ -116,21 +123,21 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-17T05:34:01Z",
-   "sha256": "aeb659594de232664b741a64043683dde4fae0547a58d779c94f91a0d521ce90",
-   "size": 2002444
+   "made": "2026-12-24T03:07:31Z",
+   "sha256": "8166cc0d02b0ba11307fcc1e8d5e3ddeb9a8a8143f1e809ed32aab62de86d52f",
+   "size": 1993870
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-23T03:18:13Z",
-   "sha256": "535ee50dae3691ff9dfdd42958f63db3a8a1fab0dbb1fae0d2b551798029e4a4",
-   "size": 2429150
+   "made": "2026-12-24T03:07:31Z",
+   "sha256": "96bffed0ac1ca539c41ddba1d591f7abccf3d70974db6f170e1f152d7cc1cec1",
+   "size": 2878672
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
-   "made": "2026-12-17T05:34:01Z",
-   "sha256": "53ecfae86ebb8b4c44c534696af40994500be24291d56e51e6c359085beeab39",
-   "size": 1988126
+   "made": "2026-12-24T03:07:31Z",
+   "sha256": "7c31aec3e82b4fe3f6b30bda3ef484a6fb4cef4b05679bc6377632040774fe8a",
+   "size": 1970367
   }
  }
 }
