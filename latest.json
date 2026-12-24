@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24T03:12:45Z",
+ "updated": "2026-12-24T07:43:25Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.14",
-   "program_version": "1.0.14",
-   "tag": "manager-v1.0.14",
-   "file": "Beacon_Church_Manager_Setup_1.0.14.zip",
-   "size": 49512922,
+   "version": "1.0.15",
+   "program_version": "1.0.15",
+   "tag": "manager-v1.0.15",
+   "file": "Beacon_Church_Manager_Setup_1.0.15.zip",
+   "size": 49526138,
    "date": "2026-12-24",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.14/Beacon_Church_Manager_Setup_1.0.14.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.15/Beacon_Church_Manager_Setup_1.0.15.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,10 +20,10 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.14 — SIGNED CERTIFICATES, YOUR OWN CERTIFICATE DESIGN, AND ONE PROGRAM FOR EVERYTHING\n- Beacon Secretary 4.48.0: the pastor, the parents and the witnesses sign certificates, letters and resolutions with a finger on their phones. The pastor's signature goes on only with a tap on Sign on the pastor's own phone, each time. After Mark done, the parents download the signed certificate in their portal.\n- Beacon Secretary: Certificate design… and Page design… change the logo, the header, the title, the words, the fonts, their size and colour, and where each part stands (drag it). A design made in Canva can be the paper.\n- Beacon Pastor 1.26.0: it carries Website Update 128, which the signatures need: click Publish Everything once. Edit in Secretary, Giving in Finance and the other Open buttons open a tab of Beacon Church Manager.\n- The church's programs are updated in Beacon Church Manager only. The page of a new tab says which separate programs are still on the computer, and helps to take them off; the church records stay.\n- A tab does not open while the separate program with the same records is open. The Updates window shows what is new.\n- Beacon Finance 48.26.0, Beacon Admin 1.34.0 and Beacon Worship & Media 1.4.0: their Help page says how they are updated now.",
+   "whats_new": "NEW IN 1.0.15 — SIGNATURES THAT FIT THE NAME, CAPITALS, AND A CHILD INTO THE MEMBERS LIST\n- Beacon Secretary 4.49.0: the signatures on a certificate are bigger and fit the printed name. In Certificate design…, choose Minister, Parents or Witnesses: Signature size and Lower, higher change them.\n- Certificate design… and Page design…: Capitals prints a line in ALL CAPITALS, with First Letters Big, in Small Capitals or as it is typed (for example the name, after you change its font).\n- Child Dedication and Requests: Add to the members… puts a child who is not in the member list yet into it, with the parents linked.\n- Attendance: the Check In list is put away at first. ✓ Check members in… opens it; Hide puts it away.\n- Put in the portal… again gives a certificate that is in the portal already its new look.\n- Beacon Pastor 1.26.1: it carries Website Update 129 (click Publish Everything once). The pastor changes the saved signature on the phone: More → My signature → Change my signature.",
    "carries": {
-    "pastor": "1.26.0",
-    "secretary": "4.48.0",
+    "pastor": "1.26.1",
+    "secretary": "4.49.0",
     "finance": "48.26.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
@@ -129,9 +129,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-24T03:07:31Z",
-   "sha256": "96bffed0ac1ca539c41ddba1d591f7abccf3d70974db6f170e1f152d7cc1cec1",
-   "size": 2878672
+   "made": "2026-12-24T07:36:52Z",
+   "sha256": "eca12008d75f6df531d64c343950701215374bc49e95cbc129dc5aa4f1004f78",
+   "size": 3147117
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
