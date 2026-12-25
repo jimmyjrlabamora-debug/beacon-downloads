@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:09:02Z",
+ "updated": "2026-12-25T07:22:19Z",
  "apps": [
   {
    "key": "manager",
@@ -96,16 +96,16 @@
   },
   {
    "key": "camhost",
-   "name": "Beacon Cam Host",
-   "version": "0.26.0",
-   "program_version": "0.26.0",
-   "tag": "camhost-v0.26.0",
-   "file": "BeaconCamHost-Setup-0.26.0.zip",
-   "size": 22713424,
-   "date": "2026-12-23",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.26.0/BeaconCamHost-Setup-0.26.0.zip",
+   "name": "Beacon Studio",
+   "version": "0.42.1",
+   "program_version": "0.42.1",
+   "tag": "camhost-v0.42.1",
+   "file": "BeaconCamHost-Setup-0.42.1.zip",
+   "size": 23262556,
+   "date": "2026-12-25",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/camhost-v0.42.1/BeaconCamHost-Setup-0.42.1.zip",
    "mac": [],
-   "whats_new": ""
+   "whats_new": "NEW IN 0.42.1: put right for Windows\nBefore that:\n- 0.42.0: a new name\n- 0.41.0: the screen stays on while you are live\n- 0.40.0: hear it yourself, and two more kinds of sound\n- 0.39.0: microphones in the scenes, and a mixer\n- 0.38.0: lower thirds, and a window you arrange yourself\n- 0.37.0: scenes, as in OBS, and effects for the sound\n- 0.36.0: less work for the computer\n- 0.35.0: the sound of a video, and of a recording\n- 0.34.0: video files (picture only)\n- 0.33.0: this computer's screen\n- 0.32.0: pictures, colours and words"
   }
  ],
  "guides": {
@@ -129,9 +129,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-24T12:03:00Z",
-   "sha256": "827d901c67fa93a2bc18ee94b89632f0a635a70a2cc409a0dc49c26ae8a128ae",
-   "size": 3174166
+   "made": "2026-12-25T07:19:24Z",
+   "sha256": "1f3ba8f7fb8220d3757dfd23bab1146830e0085489000c959a2f0418ad27f701",
+   "size": 3174386
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
