@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T16:10:01Z",
+ "updated": "2026-12-26T16:21:48Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.26",
-   "program_version": "1.0.26",
-   "tag": "manager-v1.0.26",
-   "file": "Beacon_Church_Manager_Setup_1.0.26.zip",
-   "size": 49556152,
+   "version": "1.0.27",
+   "program_version": "1.0.27",
+   "tag": "manager-v1.0.27",
+   "file": "Beacon_Church_Manager_Setup_1.0.27.zip",
+   "size": 49557365,
    "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.26/Beacon_Church_Manager_Setup_1.0.26.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.27/Beacon_Church_Manager_Setup_1.0.27.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.26 — THE PREVIEW OF THE PORTAL SHOWS THE FUNDS TOO\n- Beacon Secretary → Member Portal → See the Portal as This Member: Request funds now shows the department funds and what is left in them, as the phone does. Before, the preview said \"The fund could not be read\". The phones were right all the time.\n- The bar at the top of the preview says what the sign-in of this computer may not read.\n- Nothing to publish: the portal stays Website Update 137.\n- From 1.0.25, the same evening: on Request funds each one has their own choices, and the Treasurer's page starts with what was asked for.",
+   "whats_new": "NEW IN 1.0.27 — NO MONEY IS RELEASED WITHOUT THE PASTOR'S APPROVAL\n- In the member portal the button \"+ Disbursement Slip\" is gone. A Disbursing Officer releases money only from a fund request that the Treasurer checked and the Pastor approved, or from a standing budget that the Pastor approved. The website refuses anything else.\n- Beacon Finance 48.31.0 does not post a slip from the portal without that approval, or for more than what was approved. Before, it said nothing about a slip that had no request at all.\n- A slip sent before without a request says NOT APPROVED on its voucher. Return it; the money then needs a fund request.\n- Publish Website Update 138 (Beacon Pastor 1.26.10 → Apps & Settings → Publish Everything).",
    "carries": {
-    "pastor": "1.26.9",
+    "pastor": "1.26.10",
     "secretary": "4.53.1",
-    "finance": "48.30.1",
+    "finance": "48.31.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T15:04:57Z",
-   "sha256": "91c236877c0b16f1a36143906084fab0b389e787e9a01588dbe52ee674237563",
-   "size": 2000452
+   "made": "2026-12-26T16:13:05Z",
+   "sha256": "8ba84ce7943e644b58d299b536b74d5d1964f8c89d58b6784672f9e6930f2f51",
+   "size": 2000650
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T16:01:12Z",
-   "sha256": "f7908e4d5ce129ddc4c1301e605c324b0ffb0b8d881c276fd0059fcf8607cc02",
-   "size": 3175653
+   "made": "2026-12-26T16:13:05Z",
+   "sha256": "e786511cde3a3145ea869dfa4e7d470130dfdb8b769d42a43a0a7491df6e67d2",
+   "size": 3175380
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
