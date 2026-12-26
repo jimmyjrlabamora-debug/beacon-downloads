@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T10:49:01Z",
+ "updated": "2026-12-26T11:07:15Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.19",
-   "program_version": "1.0.19",
-   "tag": "manager-v1.0.19",
-   "file": "Beacon_Church_Manager_Setup_1.0.19.zip",
-   "size": 49546900,
+   "version": "1.0.20",
+   "program_version": "1.0.20",
+   "tag": "manager-v1.0.20",
+   "file": "Beacon_Church_Manager_Setup_1.0.20.zip",
+   "size": 49549332,
    "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.19/Beacon_Church_Manager_Setup_1.0.19.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.20/Beacon_Church_Manager_Setup_1.0.20.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.19 — THE PASTOR OPENS EVERY SIGNED CERTIFICATE ON THE PHONE\n- Beacon Pastor on the phone → More → What you signed: every certificate and document is there once, and a tap opens it with all its signatures. Before, the list had one line for every time the pastor tapped Sign, and nothing in it could be opened.\n- Beacon Secretary 4.53.0 puts them there by itself, also those that were signed before. Only the pastor's own phone can open them.\n- First publish Website Update 133: Beacon Pastor 1.26.5 → Apps & Settings → Publish Everything.",
+   "whats_new": "NEW IN 1.0.20 — A FUND REQUEST SHOWS WHAT IS REALLY LEFT IN THE FUND\n- Fund requests in the member portal show the ministry's fund at the end of the last finalized month (in December: November's), less every request the Pastor approved since. Before, every request showed the same amount, also after others were approved.\n- When a request is more than what is left, the Treasurer and the Pastor are told, and asked again before it goes on.\n- Beacon Finance 48.27.0 sends the amounts. Open it once after the update, on the computer that is signed in to Online Giving.\n- First publish Website Update 134: Beacon Pastor 1.26.6 → Apps & Settings → Publish Everything.",
    "carries": {
-    "pastor": "1.26.5",
+    "pastor": "1.26.6",
     "secretary": "4.53.0",
-    "finance": "48.26.0",
+    "finance": "48.27.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-24T03:07:31Z",
-   "sha256": "8166cc0d02b0ba11307fcc1e8d5e3ddeb9a8a8143f1e809ed32aab62de86d52f",
-   "size": 1993870
+   "made": "2026-12-26T10:58:54Z",
+   "sha256": "581a72e7bbe9071c94236890ca99b34a6d7f1665737f355bb0085e704beac402",
+   "size": 1993661
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T10:42:58Z",
-   "sha256": "3bb026664459633ce8391f1630bfa2eae6614033a52abafb99895ba6d8b1a202",
-   "size": 3175467
+   "made": "2026-12-26T10:58:54Z",
+   "sha256": "8d51d0164844eb2713c8278cceb0eb9bb7d83e511c2b748bc41483e942d0932f",
+   "size": 3175818
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
