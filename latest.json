@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:23:21Z",
+ "updated": "2026-12-26T15:03:56Z",
  "apps": [
   {
    "key": "manager",
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T14:15:53Z",
-   "sha256": "8fac57c5831b007d06d1c6ed0fe13ef0a40fb60c4e94f7c2d9abef066aa0482f",
-   "size": 2000907
+   "made": "2026-12-26T14:59:30Z",
+   "sha256": "c90cd97c7f84ec4082c9042981500d7ebaa44b3df706d3f83277ebc27aa27f97",
+   "size": 2000788
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T14:15:53Z",
-   "sha256": "344abe9e6ca98de5758e21121bdc2ed0b1cfa5d74124cd4af7b0a702466da113",
-   "size": 3175641
+   "made": "2026-12-26T14:59:30Z",
+   "sha256": "260a527205032aea8be6dda5cac79ba79237dd40e5d46b2426e7c29b581c252d",
+   "size": 3175649
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
