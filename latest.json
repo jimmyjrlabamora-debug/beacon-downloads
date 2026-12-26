@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T11:07:15Z",
+ "updated": "2026-12-26T11:32:53Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.20",
-   "program_version": "1.0.20",
-   "tag": "manager-v1.0.20",
-   "file": "Beacon_Church_Manager_Setup_1.0.20.zip",
-   "size": 49549332,
+   "version": "1.0.21",
+   "program_version": "1.0.21",
+   "tag": "manager-v1.0.21",
+   "file": "Beacon_Church_Manager_Setup_1.0.21.zip",
+   "size": 49550900,
    "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.20/Beacon_Church_Manager_Setup_1.0.20.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.21/Beacon_Church_Manager_Setup_1.0.21.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.20 — A FUND REQUEST SHOWS WHAT IS REALLY LEFT IN THE FUND\n- Fund requests in the member portal show the ministry's fund at the end of the last finalized month (in December: November's), less every request the Pastor approved since. Before, every request showed the same amount, also after others were approved.\n- When a request is more than what is left, the Treasurer and the Pastor are told, and asked again before it goes on.\n- Beacon Finance 48.27.0 sends the amounts. Open it once after the update, on the computer that is signed in to Online Giving.\n- First publish Website Update 134: Beacon Pastor 1.26.6 → Apps & Settings → Publish Everything.",
+   "whats_new": "NEW IN 1.0.21 — APPROVE SEVERAL OFFERING SLIPS OR DISBURSEMENTS AT ONCE\n- Beacon Finance 48.28.0: on Offering Slips and on Disbursements, select several rows (Shift or Ctrl + click, Ctrl+A for all), then More → Approve. It says how many and the total, and asks once.\n- Those already approved and those of a closed month are left as they are. The books are the same.",
    "carries": {
     "pastor": "1.26.6",
     "secretary": "4.53.0",
-    "finance": "48.27.0",
+    "finance": "48.28.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T10:58:54Z",
-   "sha256": "581a72e7bbe9071c94236890ca99b34a6d7f1665737f355bb0085e704beac402",
-   "size": 1993661
+   "made": "2026-12-26T11:24:38Z",
+   "sha256": "76434958fb2078f2889894f52f34de25052165e03a569ada0195637bd5149a0e",
+   "size": 2000905
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T10:58:54Z",
-   "sha256": "8d51d0164844eb2713c8278cceb0eb9bb7d83e511c2b748bc41483e942d0932f",
-   "size": 3175818
+   "made": "2026-12-26T11:24:38Z",
+   "sha256": "6db08088d9dc1931eeab204156010230dafdaf2e3160e5e28d2be0c9040cda2d",
+   "size": 3175664
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
