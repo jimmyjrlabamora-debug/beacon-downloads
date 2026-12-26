@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:09:14Z",
+ "updated": "2026-12-26T12:49:01Z",
  "apps": [
   {
    "key": "manager",
@@ -129,9 +129,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T12:02:37Z",
-   "sha256": "2d6c9f3f00440bfb1343e6d7c8c89138f818f8def2e7e908f00c1444fd095bbc",
-   "size": 3175866
+   "made": "2026-12-26T12:45:50Z",
+   "sha256": "d54574be681d9d1f2472fe2ee9e8ae32024e5716e35b2abfdba6125c7ccaf68d",
+   "size": 3175726
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
