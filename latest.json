@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T15:03:56Z",
+ "updated": "2026-12-26T15:12:29Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.23",
-   "program_version": "1.0.23",
-   "tag": "manager-v1.0.23",
-   "file": "Beacon_Church_Manager_Setup_1.0.23.zip",
-   "size": 49554930,
+   "version": "1.0.25",
+   "program_version": "1.0.25",
+   "tag": "manager-v1.0.25",
+   "file": "Beacon_Church_Manager_Setup_1.0.25.zip",
+   "size": 49556349,
    "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.23/Beacon_Church_Manager_Setup_1.0.23.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.25/Beacon_Church_Manager_Setup_1.0.25.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.23 — REQUEST FUNDS SHOWS THE FUND THAT IS CHOSEN\n- In the member portal, every church leader and officer can choose any ministry that has a fund, or the General Fund, on the request form, and sees what is left in it. Choose another one and the amount changes. The General Fund shows only when it is chosen.\n- Fixed: ministry heads often did not see their fund: the form was opened before the fund had come in, and stayed that way.\n- Who may request funds is the same: the \"Church leaders and officers\" of Beacon Secretary, the lead pastor and the office officers.\n- Publish Website Update 136 (Beacon Pastor 1.26.8 → Apps & Settings → Publish Everything), then open Beacon Finance 48.29.0 once on the computer that is signed in to Online Giving, and leave it open for a minute: it sends the General Fund.",
+   "whats_new": "NEW IN 1.0.25 — REQUEST FUNDS: EACH ONE'S OWN CHOICES\n- In the member portal, the head of a ministry asks from its own fund. Every leader and officer who may ask also has Church Operations and the department funds that no ministry heads (General Fund, Missions, Supply, Special Event …). The Pastor has all.\n- The Treasurer's page starts with what was asked for. Church Operations is paid from Tithes / Operations (before allocation).\n- Who heads what comes from Beacon Pastor on the phone → Roles → Ministry leaders: a ministry with a head has the fund by its own name (Building: the Building Fund), and Church Care the Benevolence fund. Only that head and the Pastor can choose it.\n- Open Beacon Finance 48.30.1 once on the computer that is signed in to Online Giving, and leave it open for a minute: it sends the funds. Then publish Website Update 137, which takes the place of 136 (Beacon Pastor 1.26.9 → Apps & Settings → Publish Everything).",
    "carries": {
-    "pastor": "1.26.8",
+    "pastor": "1.26.9",
     "secretary": "4.53.0",
-    "finance": "48.29.0",
+    "finance": "48.30.1",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T14:59:30Z",
-   "sha256": "c90cd97c7f84ec4082c9042981500d7ebaa44b3df706d3f83277ebc27aa27f97",
-   "size": 2000788
+   "made": "2026-12-26T15:04:57Z",
+   "sha256": "91c236877c0b16f1a36143906084fab0b389e787e9a01588dbe52ee674237563",
+   "size": 2000452
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T14:59:30Z",
-   "sha256": "260a527205032aea8be6dda5cac79ba79237dd40e5d46b2426e7c29b581c252d",
-   "size": 3175649
+   "made": "2026-12-26T15:04:57Z",
+   "sha256": "c78e33d8beff1fed9d3f7152ec7c958f7c1778f99909c52c6a5cbd7b1eafa660",
+   "size": 3175779
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
