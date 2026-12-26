@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T12:49:01Z",
+ "updated": "2026-12-26T14:23:21Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.22",
-   "program_version": "1.0.22",
-   "tag": "manager-v1.0.22",
-   "file": "Beacon_Church_Manager_Setup_1.0.22.zip",
-   "size": 49549051,
+   "version": "1.0.23",
+   "program_version": "1.0.23",
+   "tag": "manager-v1.0.23",
+   "file": "Beacon_Church_Manager_Setup_1.0.23.zip",
+   "size": 49554930,
    "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.22/Beacon_Church_Manager_Setup_1.0.22.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.23/Beacon_Church_Manager_Setup_1.0.23.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.22 — FUND REQUESTS: WHAT IS LEFT IN THE FUND IS ALWAYS RIGHT\n- Each request in the member portal shows what is left, what the month ended with, and that day: \"₱1,000.00 left of ₱3,000.00 (Nov 30, 2026)\". If the amounts are not those of the last finalized month, the page says so.\n- The funds are read again at the moment of approving, so a request approved on another phone counts too.\n- Fixed: a request could be taken off its fund twice, when the page was refreshed twice at the same moment or when the connection dropped while its slip was posted.\n- Publish Website Update 135 (Beacon Pastor 1.26.7 → Apps & Settings → Publish Everything), then open Beacon Finance 48.28.1 once on the computer that is signed in to Online Giving, and leave it open for a minute.",
+   "whats_new": "NEW IN 1.0.23 — REQUEST FUNDS SHOWS THE FUND THAT IS CHOSEN\n- In the member portal, every church leader and officer can choose any ministry that has a fund, or the General Fund, on the request form, and sees what is left in it. Choose another one and the amount changes. The General Fund shows only when it is chosen.\n- Fixed: ministry heads often did not see their fund: the form was opened before the fund had come in, and stayed that way.\n- Who may request funds is the same: the \"Church leaders and officers\" of Beacon Secretary, the lead pastor and the office officers.\n- Publish Website Update 136 (Beacon Pastor 1.26.8 → Apps & Settings → Publish Everything), then open Beacon Finance 48.29.0 once on the computer that is signed in to Online Giving, and leave it open for a minute: it sends the General Fund.",
    "carries": {
-    "pastor": "1.26.7",
+    "pastor": "1.26.8",
     "secretary": "4.53.0",
-    "finance": "48.28.1",
+    "finance": "48.29.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T12:02:37Z",
-   "sha256": "dd169bec74619f5b8555f440a481fa6b03977b89943eaa294bd5023b49625733",
-   "size": 2000509
+   "made": "2026-12-26T14:15:53Z",
+   "sha256": "8fac57c5831b007d06d1c6ed0fe13ef0a40fb60c4e94f7c2d9abef066aa0482f",
+   "size": 2000907
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T12:45:50Z",
-   "sha256": "d54574be681d9d1f2472fe2ee9e8ae32024e5716e35b2abfdba6125c7ccaf68d",
-   "size": 3175726
+   "made": "2026-12-26T14:15:53Z",
+   "sha256": "344abe9e6ca98de5758e21121bdc2ed0b1cfa5d74124cd4af7b0a702466da113",
+   "size": 3175641
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
