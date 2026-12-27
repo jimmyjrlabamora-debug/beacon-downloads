@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26T16:48:13Z",
+ "updated": "2026-12-27T06:59:05Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.28",
-   "program_version": "1.0.28",
-   "tag": "manager-v1.0.28",
-   "file": "Beacon_Church_Manager_Setup_1.0.28.zip",
-   "size": 49557718,
-   "date": "2026-12-26",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.28/Beacon_Church_Manager_Setup_1.0.28.zip",
+   "version": "1.0.29",
+   "program_version": "1.0.29",
+   "tag": "manager-v1.0.29",
+   "file": "Beacon_Church_Manager_Setup_1.0.29.zip",
+   "size": 49554401,
+   "date": "2026-12-27",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.29/Beacon_Church_Manager_Setup_1.0.29.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,11 +20,11 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.28 — RELEASE NOW SHOWS EACH PERSON ONCE\n- In the member portal, the Disbursing Officer's list \"Release now\" puts a person together also when the name is written in two ways (\"Juan Jr. Reyes\" and \"Juan Reyes, Jr.\"): one name, one subtotal. The amounts are the same.\n- Publish Website Update 139 (Beacon Pastor 1.26.11 → Apps & Settings → Publish Everything).\n- From 1.0.27, the same night: no money is released without the Pastor's approval, in the portal and in Beacon Finance 48.31.0.",
+   "whats_new": "NEW IN 1.0.29 — THE DISTRICT TITHE, AS SOON AS ITS MONTH IS FINALIZED\n- Beacon Finance 48.32.0: when a month is finalized before its last day, its District Tithe can be released in the member portal at once.\nBefore, the Disbursing Officer's phone said \"Nothing due yet\" until the last day of the month. It goes to the phones by itself.\n- Standing Budgets: \"Released on\" is for the District Tithe too, like every standing budget.\n- With nothing to release, the phone says up to which month the tithe is paid and which month is next.\n- Update every computer that opens Beacon Finance: an older one can take the tithe off the phones again.\n- Publish Website Update 140 (Beacon Pastor 1.26.12 → Apps & Settings → Publish Everything).",
    "carries": {
-    "pastor": "1.26.11",
+    "pastor": "1.26.12",
     "secretary": "4.53.1",
-    "finance": "48.31.0",
+    "finance": "48.32.0",
     "admin": "1.34.0",
     "worship": "1.4.0"
    }
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-26T16:13:05Z",
-   "sha256": "8ba84ce7943e644b58d299b536b74d5d1964f8c89d58b6784672f9e6930f2f51",
-   "size": 2000650
+   "made": "2026-12-27T06:49:50Z",
+   "sha256": "9c0fc51480aaa0cfca8bd9c569a737393942eaa3ef77f4c863c1df17c0afa9c6",
+   "size": 2000789
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-26T16:39:52Z",
-   "sha256": "7a2d09297169ec3115851c0ff41ed475caf3b4f76e12451df42d180c1b7c721b",
-   "size": 3175623
+   "made": "2026-12-27T06:49:50Z",
+   "sha256": "ea37d195d8755f84b8e63179f3fd3c2a483073a8071ec0c6ad31cd114509bc60",
+   "size": 3175567
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
