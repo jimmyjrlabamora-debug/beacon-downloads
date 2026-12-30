@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T10:25:00Z",
+ "updated": "2026-12-30T15:14:24Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.30",
-   "program_version": "1.0.30",
-   "tag": "manager-v1.0.30",
-   "file": "Beacon_Church_Manager_Setup_1.0.30.zip",
-   "size": 49558277,
-   "date": "2026-12-28",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.30/Beacon_Church_Manager_Setup_1.0.30.zip",
+   "version": "1.0.31",
+   "program_version": "1.0.31",
+   "tag": "manager-v1.0.31",
+   "file": "Beacon_Church_Manager_Setup_1.0.31.zip",
+   "size": 49560871,
+   "date": "2026-12-30",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.31/Beacon_Church_Manager_Setup_1.0.31.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,9 +20,9 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.30 — THE RIGHT TIME EVERYWHERE\n- Beacon Finance 48.32.1: \"Drive synced\" at the top showed London time, 8 hours behind the Philippines. It now follows the clock of this computer. The same for the edit lock, the audit trail, the history of Data Health, the attachments, the backups on Google Drive and the Excel files.\n- Beacon Secretary 4.53.2 and Beacon Worship & Media 1.4.1: the last sync with Google Drive, the same. In Beacon Secretary also the day on which a dedication or baptism request was sent.\n- Beacon Pastor 1.26.13: the day on which a Church Report was published. Beacon Admin 1.34.1: the day of its User Guide.\n- Only the times shown were wrong: the syncing was right, and no amount changed.\n- Publish Website Update 141 (Beacon Pastor → Apps & Settings → Publish Everything): the Auditor's page says on which day a month was published.",
+   "whats_new": "NEW IN 1.0.31 — THE CHURCH'S WEBSITE IN THE MEMBER PORTAL\n- In the member portal, the Church tab has a new button at the end: Open the website (www.beaconassembly.org). It opens in its own window; the portal stays open.\n- The Sign in page has a small link to the website too, for visitors and new members who have no PIN yet.\n- Publish Website Update 142 (Beacon Pastor 1.26.14 → Apps & Settings → Publish Everything).",
    "carries": {
-    "pastor": "1.26.13",
+    "pastor": "1.26.14",
     "secretary": "4.53.2",
     "finance": "48.32.1",
     "admin": "1.34.1",
@@ -129,9 +129,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-28T10:17:19Z",
-   "sha256": "986831c5f4beaaaa044108989d8413b193015a93e378db85c6f9ac90e550acec",
-   "size": 3175555
+   "made": "2026-12-30T15:05:23Z",
+   "sha256": "a2ff499110c7231e4279585585f04a1d01d272ae7621528ebd287dbc9d8f83bf",
+   "size": 3175814
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
