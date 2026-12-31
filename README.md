@@ -1,7 +1,7 @@
 # Beacon Downloads
 
 Beacon Church Manager, the church programs of Beacon Christian Assembly in one package (Secretary, Finance, Admin, Worship & Media and
-Pastor), for Windows and the Mac; and Beacon Studio (it was called Beacon Cam Host). The separate setups of those programs are the older ones, without new updates.
+Pastor); and Beacon Studio (it was called Beacon Cam Host).
 
 **Download page:** see the link in this repository's About box (GitHub Pages).
 
