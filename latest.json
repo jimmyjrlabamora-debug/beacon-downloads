@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T01:29:33Z",
+ "updated": "2026-12-31T02:16:34Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.33",
-   "program_version": "1.0.33",
-   "tag": "manager-v1.0.33",
-   "file": "Beacon_Church_Manager_Setup_1.0.33.zip",
-   "size": 49564664,
+   "version": "1.0.34",
+   "program_version": "1.0.34",
+   "tag": "manager-v1.0.34",
+   "file": "Beacon_Church_Manager_Setup_1.0.34.zip",
+   "size": 49567096,
    "date": "2026-12-31",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.33/Beacon_Church_Manager_Setup_1.0.33.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.34/Beacon_Church_Manager_Setup_1.0.34.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,12 +20,12 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.33 — THE NOTE OF A NEW ACTIVITY MADE ON THE PHONE\n- Beacon Admin on the phone: what you type in Notes for a new activity now arrives. The members see it in the portal at once, and Beacon Admin on the computer (1.34.3) has it too. Before, it was lost.\n- To keep a new activity off the church's website, write the word private in its name or its notes. This works on the phone too.\n- Publish Website Update 144 (Beacon Pastor 1.26.16 → Apps & Settings → Publish Everything).",
+   "whats_new": "NEW IN 1.0.34 — WHO SIGNS THE REPORTS AND THE DOCUMENTS\n- Beacon Finance 48.32.2: the names under the monthly record and the vouchers are the ones of your own book (Settings & Audit → General → Save Signatories). If your names are saved there, nothing changes. A name that is not saved leaves an empty line to sign on.\n- Beacon Secretary 4.53.3: a new document has the church secretary's name from your newest document. To change it, type it in Documents → Letterhead… → Church secretary.\n- The examples in the programs are made-up people. There is nothing to publish.",
    "carries": {
-    "pastor": "1.26.16",
-    "secretary": "4.53.2",
-    "finance": "48.32.1",
-    "admin": "1.34.3",
+    "pastor": "1.26.17",
+    "secretary": "4.53.3",
+    "finance": "48.32.2",
+    "admin": "1.34.4",
     "worship": "1.4.1"
    }
   },
@@ -111,9 +111,9 @@
  "guides": {
   "admin": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
-   "made": "2026-12-31T01:21:55Z",
-   "sha256": "ba514d0931ce22a8c951a4224dc6e2df36cd210d83fe07aa413464ed0072e932",
-   "size": 1599246
+   "made": "2026-12-31T02:09:55Z",
+   "sha256": "e55f1bd1661acc9485296db790a967a9afbb51c1e11e3eb529d0cd3751186a4b",
+   "size": 1599358
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
@@ -123,15 +123,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-28T10:17:19Z",
-   "sha256": "0cf6053289b18cc92f4679c6c49b56e72e7743fe579bde961b09f72361b7392a",
-   "size": 2000223
+   "made": "2026-12-31T02:09:55Z",
+   "sha256": "5d17fe7bf18d774371624b866af1a747f998ab228d73bf9d0074df3f69340b37",
+   "size": 2000558
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-31T01:21:55Z",
-   "sha256": "432f39cfa46180494624b661f39ae156c580b8b205c9d1a534eb6230039ed815",
-   "size": 3175754
+   "made": "2026-12-31T02:09:55Z",
+   "sha256": "52146323cc0b065325ea03080e6738276a1bd17bf1a20670623312cc6c3bf36b",
+   "size": 3175288
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
