@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-31T11:05:29Z",
+ "updated": "2026-12-31T11:49:16Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.37",
-   "program_version": "1.0.37",
-   "tag": "manager-v1.0.37",
-   "file": "Beacon_Church_Manager_Setup_1.0.37.zip",
-   "size": 49570756,
+   "version": "1.0.38",
+   "program_version": "1.0.38",
+   "tag": "manager-v1.0.38",
+   "file": "Beacon_Church_Manager_Setup_1.0.38.zip",
+   "size": 49577754,
    "date": "2026-12-31",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.37/Beacon_Church_Manager_Setup_1.0.37.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.38/Beacon_Church_Manager_Setup_1.0.38.zip",
    "mac": [],
-   "whats_new": "NEW IN 1.0.37 — RELEASE NOW: TAP A LINE, OR RELEASE ALL\n- In the member portal, the Disbursing Officer taps a line under a person's name in Release now, and its Disbursement Slip opens.\n- Two or more items for one person: Release all shows them on one page with the total, and the person signs once. Each item still gets its own slip, so the bookkeeper records or returns each one by itself.\n- There is one release card now. The budgets that are not due yet, already released, or waiting for the Pastor are behind the button Other standing budgets, each with its reason.\n- Fixed: when a returned slip was opened and left with Cancel, a liquidation sent right after it took its place.\n- Publish Website Update 146 (Beacon Pastor 1.27.1 → Apps & Settings → Publish Everything).",
+   "whats_new": "NEW IN 1.0.38 — ALL THE RECEIPTS OF A REQUEST ON ONE SLIP\n- In the member portal, a Disbursement Slip takes every receipt of its fund request, up to 30 (before: 6), and so does a liquidation (before: 8).\n- Fixed: when a returned slip or a returned request was opened with a bad connection, a receipt that could not be read was left out without a word. Now the page says so, and nothing can be sent before every picture is there.\n- Fixed: a slip whose pictures were still being sent could go out for another request, when Cancel was tapped and another slip was opened in that time. Now the page stays open until it is sent.\n- Beacon Finance 48.32.4: Slips from the Portal reads the pictures faster and counts them.\n- Publish Website Update 147 (Beacon Pastor 1.27.2 → Apps & Settings → Publish Everything). It takes the place of 146.",
    "carries": {
-    "pastor": "1.27.1",
+    "pastor": "1.27.2",
     "secretary": "4.53.3",
-    "finance": "48.32.3",
+    "finance": "48.32.4",
     "admin": "1.34.4",
     "worship": "1.4.1"
    }
@@ -50,15 +50,15 @@
   },
   "finance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/finance_User_Guide.pdf",
-   "made": "2026-12-31T02:45:54Z",
-   "sha256": "5e37f85601fbd99f7479885b636f1cb2e4133346645a6101cc0d8580456e0a4a",
-   "size": 2000578
+   "made": "2026-12-31T11:42:40Z",
+   "sha256": "dfb6179d235dbfaa8ca1b52c068d4e1e8fed2381813a80beb411fd7b68084097",
+   "size": 2000207
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-31T10:56:50Z",
-   "sha256": "6721c357d733b124c1bf8eaba6f52899aec945c33d0cbd4122d0bbe9e6af99d5",
-   "size": 3175439
+   "made": "2026-12-31T11:42:40Z",
+   "sha256": "40620e3229e22773f78001857f12cebd9e495445b39f5b7de4a0236ce1761122",
+   "size": 3175505
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
