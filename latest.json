@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T19:55:45Z",
+ "updated": "2026-12-31T01:29:33Z",
  "apps": [
   {
    "key": "manager",
    "name": "Beacon Church Manager",
-   "version": "1.0.32",
-   "program_version": "1.0.32",
-   "tag": "manager-v1.0.32",
-   "file": "Beacon_Church_Manager_Setup_1.0.32.zip",
-   "size": 49562703,
+   "version": "1.0.33",
+   "program_version": "1.0.33",
+   "tag": "manager-v1.0.33",
+   "file": "Beacon_Church_Manager_Setup_1.0.33.zip",
+   "size": 49564664,
    "date": "2026-12-31",
-   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.32/Beacon_Church_Manager_Setup_1.0.32.zip",
+   "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.33/Beacon_Church_Manager_Setup_1.0.33.zip",
    "mac": [
     {
      "name": "Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip",
@@ -20,12 +20,12 @@
      "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/manager-v1.0.12/Beacon_Church_Manager_1.0.12-macOS-AppleSilicon.zip"
     }
    ],
-   "whats_new": "NEW IN 1.0.32 — THE COMING ACTIVITIES ON THE CHURCH'S WEBSITE\n- Beacon Admin 1.34.2: Publish & Notify also sends the coming activities to the Events page of www.beaconassembly.org: only the title, the date and the time. No names, no places, no notes.\n- To keep an activity off the website, write the word private in its title or its notes (on the phone: in its name).\n- A day that is over goes away by itself.\n- Publish Website Update 143 (Beacon Pastor 1.26.15 → Apps & Settings → Publish Everything).",
+   "whats_new": "NEW IN 1.0.33 — THE NOTE OF A NEW ACTIVITY MADE ON THE PHONE\n- Beacon Admin on the phone: what you type in Notes for a new activity now arrives. The members see it in the portal at once, and Beacon Admin on the computer (1.34.3) has it too. Before, it was lost.\n- To keep a new activity off the church's website, write the word private in its name or its notes. This works on the phone too.\n- Publish Website Update 144 (Beacon Pastor 1.26.16 → Apps & Settings → Publish Everything).",
    "carries": {
-    "pastor": "1.26.15",
+    "pastor": "1.26.16",
     "secretary": "4.53.2",
     "finance": "48.32.1",
-    "admin": "1.34.2",
+    "admin": "1.34.3",
     "worship": "1.4.1"
    }
   },
@@ -111,9 +111,9 @@
  "guides": {
   "admin": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/admin_User_Guide.pdf",
-   "made": "2026-12-30T19:46:57Z",
-   "sha256": "e9f0659a4926e2fa22a076c9c9530a454b661af511aa471331debbb3280e39bc",
-   "size": 1599364
+   "made": "2026-12-31T01:21:55Z",
+   "sha256": "ba514d0931ce22a8c951a4224dc6e2df36cd210d83fe07aa413464ed0072e932",
+   "size": 1599246
   },
   "attendance": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/attendance_User_Guide.pdf",
@@ -129,9 +129,9 @@
   },
   "secretary": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/secretary_User_Guide.pdf",
-   "made": "2026-12-30T19:46:57Z",
-   "sha256": "9a505f2cf27f95ac40c66039891f6113ff8990d36b898de532bfb20b69259002",
-   "size": 3175710
+   "made": "2026-12-31T01:21:55Z",
+   "sha256": "432f39cfa46180494624b661f39ae156c580b8b205c9d1a534eb6230039ed815",
+   "size": 3175754
   },
   "worship": {
    "url": "https://github.com/jimmyjrlabamora-debug/beacon-downloads/releases/download/user-guides/worship_User_Guide.pdf",
